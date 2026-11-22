@@ -1204,31 +1204,41 @@
 	clergymen = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 51
+		size = 50
 	}
 	artisans = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 415
+		size = 407
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 90
+		size = 98
 	}
 	soldiers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 41
+		size = 40
 	}
 	farmers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 100
+		size = 99
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 22
+		size = 23
+	}
+	clergymen = {
+		culture = greco_roman
+		religion = placeholder
+		size = 1
+	}
+	soldiers = {
+		culture = greco_roman
+		religion = placeholder
+		size = 1
 	}
 }

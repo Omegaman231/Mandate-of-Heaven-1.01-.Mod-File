@@ -740,124 +740,124 @@
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 735
+		size = 420
 	}
 	aristocrats = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 1363
+		size = 1678
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 29511
+		size = 16864
 	}
 	artisans = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 54808
+		size = 67455
 	}
 	officers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 100
+		size = 57
 	}
 	officers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 185
+		size = 228
 	}
 	bureaucrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 125
+		size = 71
 	}
 	bureaucrats = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 233
+		size = 287
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 367
+		size = 210
 	}
 	clergymen = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 681
+		size = 838
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 1152
+		size = 658
 	}
 	soldiers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 2140
+		size = 2634
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 22097
+		size = 12627
 	}
 	farmers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 41038
+		size = 50508
 	}
 }
 499 = {
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 400
+		size = 229
 	}
 	aristocrats = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 744
+		size = 915
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 183
+		size = 105
 	}
 	clergymen = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 340
+		size = 418
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 1344
+		size = 768
 	}
 	artisans = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 2495
+		size = 3071
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 16954
+		size = 9688
 	}
 	farmers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 31488
+		size = 38754
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 720
+		size = 411
 	}
 	soldiers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 1336
+		size = 1645
 	}
 }
 500 = {

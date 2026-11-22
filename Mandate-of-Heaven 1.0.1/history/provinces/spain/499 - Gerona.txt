@@ -1,5 +1,5 @@
-owner = ROM
-controller = ROM
-add_core = ROM
+owner = HIS
+controller = HIS
+add_core = HIS
 trade_goods = fruit
 life_rating = 35

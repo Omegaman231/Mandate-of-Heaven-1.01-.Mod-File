@@ -101,51 +101,51 @@
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 149
+		size = 153
 	}
 	aristocrats = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 275
+		size = 271
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 134
+		size = 138
 	}
 	clergymen = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 247
+		size = 243
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 893
+		size = 919
 	}
 	artisans = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 1659
+		size = 1633
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 168
+		size = 173
 	}
 	soldiers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 314
+		size = 309
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 12092
+		size = 12437
 	}
 	farmers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 22457
+		size = 22112
 	}
 }

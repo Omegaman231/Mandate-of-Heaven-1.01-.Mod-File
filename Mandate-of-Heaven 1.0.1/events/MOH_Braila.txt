@@ -1,0 +1,23 @@
+# Mandate of Heaven - whoever holds Braila takes Bacau with it (before 1862, not Dacia)
+country_event = {
+	id = 77720
+	title = "moh_braila_title"
+	desc = "moh_braila_desc"
+	picture = "war_ended"
+
+	trigger = {
+		NOT = { tag = DAC }
+		NOT = { year = 1862 }
+		owns = 668
+		NOT = { owns = 672 }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "moh_braila_opt"
+		672 = { secede_province = THIS }
+	}
+}

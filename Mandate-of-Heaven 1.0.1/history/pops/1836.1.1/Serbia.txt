@@ -320,52 +320,52 @@
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 157
+		size = 162
 	}
 	clergymen = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 293
+		size = 288
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 1704
+		size = 1753
 	}
 	artisans = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 3162
+		size = 3113
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 241
+		size = 248
 	}
 	soldiers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 447
+		size = 440
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 16805
+		size = 17285
 	}
 	farmers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 31211
+		size = 30731
 	}
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 279
+		size = 286
 	}
 	aristocrats = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 517
+		size = 510
 	}
 }
 804 = {
