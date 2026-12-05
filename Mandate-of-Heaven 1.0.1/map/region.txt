@@ -288,9 +288,9 @@ HAI_2213 = { 2213 2214 2215 2216 }
 
 AUS_654 = { 654 655 656 661 657 659 660 2533 } #Western Siebenburgen
 
-MOL_673 = { 670 662 663 673 672 671 } #Moldavia
+MOL_673 = { 670 662 663 673 671 676 677 678 } #Moldavia
 
-WAL_665 = { 664 666 665 668 667 669 674 675 818 } #Wallachia
+WAL_665 = { 664 666 665 668 667 669 672 } #Wallachia
 
 
 
@@ -670,7 +670,7 @@ BEL_1990 = { 1990 1991 1996 1997 1998 } #Congo Orientale
 
 BEL_1984 = { 1984 1986 1994 } #Kasai
 
-BEL_1977 = { 1982 1983 1985} #Bas-Congo
+BEL_1977 = { 1982 1983 1985 2000 } #Bas-Congo
 
 BEL_1992 = { 1992 1993 1995 } #Equateur
 
@@ -753,9 +753,9 @@ RUS_1090 = { 1091 1092 1094 1095 1096 }
 
 
 
-TUR_853 = { 849 853 852 851 850 2583 2582 2569 2577 800 } #Albania + Montenegro
+TUR_853 = { 849 853 852 851 850 2583 2582 2569 2577 800 803 } #Albania + Montenegro
 
-TUR_803 = { 803 804 798 802 799 794 797 795 796 } #Southern Serbia
+TUR_803 = { 804 798 802 799 794 797 795 796 } #Southern Serbia
 
 #TUR_806 = { 806 807 } #North Macedonia
 
@@ -767,7 +767,7 @@ GRE_837 = { 834 837 836 835 838 832 831 833 825 824 826 827 839 840 841 842 843 
 
 #TUR_819 = { 819 820 821 } #West Macedonia
 
-TUR_805 = { 805 806 807 819 820 821 822 823 829 830 } #East Macedonia (Macedonia)
+TUR_805 = { 805 806 807 819 820 821 822 823 829 830 808 } #East Macedonia (Macedonia)
 
 #EGY_843 = { 843 844 845 846 847 848 } #Aegean Islands
 
@@ -775,7 +775,7 @@ TUR_855 = { 855 856 857 } #Cyprus
 
 #TUR_809 = { 809 808 815 816 817 } #Rumelia
 
-TUR_810 = { 809 808 810 811 812 813 814 815 816 817 } #Bulgaria
+TUR_810 = { 809 810 811 812 813 814 815 816 817 674 675 818 } #Bulgaria
 
 
 TUR_860 = { 860 828 858 859 861 } #Thrace
@@ -1015,7 +1015,6 @@ RUS_994 = { 994 996 997 1006 1007 } #Ingria
 
 RUS_965 = { 968 969 970 971 972 } #Cherson
 
-RUS_676 = { 676 677 678 } #Budjak
 
 #RUS_1009 = { 1009 1010 1014 1015 1016 } #Bryansk
 
@@ -1029,19 +1028,17 @@ AUS_662 = { 702 951 952 953} #East Galicia
 
 AUS_633 = { 633 634 635 636 637 638 950 } #Slovakia
 
-AUS_780 = { 780 781 782 774 } #South Dalmatia
 
 #AUS_781 = { 781 } # North Dalmatia
 
-AUS_771 = { 771 772 773 775 776 777 783 788 787 789 786 785 784 } #Croatia
+AUS_771 = { 771 772 773 775 776 777 783 788 787 789 786 785 784 774 781 780 782 } #Croatia
 
 AUS_647 = { 647 651 652 653 } #Alfold
 
 AUS_623 = { 623 639 640 642 643 644 624 } #Transdanubia
 
-AUS_778 = { 778 769 770 736 737} #Istria
 
-AUS_729 = { 729 730 731 732 733 } #Venetia
+AUS_729 = { 729 730 731 732 733 737 769 736 770 778 } #Venetia
 
 AUS_726 = { 726 727 728 } #Lombardia
 
@@ -1122,25 +1119,22 @@ RUS_948 = { 945 946 948 944 949 }
 
 #West Africa
 
-ENG_1785 = { 1785 } #Gambia
+ENG_1785 = { 1785 1792 1788 1791 1793 } #Gambia
 
 FRA_1783 = { 1783 1784 1786 1787 1789 1790 2573 } #Senegal
 
-FRA_1792 = { 1792 1788 1791 1793 } #Casamance
 
 ENG_1884 = { 1884 1885 1886 } #Sierra Leone 
 
-POR_1877 = { 1877 1878 } #Guinea-Bissau
 
-FRA_1879 = { 1879 1880 1881 1882 1883 } #Guinea
+FRA_1879 = { 1879 1880 1881 1882 1883 1877 1878 } #Guinea
 
 LIB_1887 = { 1887 1888 1889 1890 1891 } #Liberia 
 
-FRA_1895 = { 1892 1895 1898} #West Ivory Coast 
+FRA_1892 = { 1892 1895 1898 1894 1897 1899 } #Ivory Coast
 
 FRA_1893 = { 1893 1896 1900 } #Windward Coast
 
-FRA_1894 = { 1894 1897 1899 } #East Ivory Coast 
 
 FRA_1901 = { 1901 1903 1904 } #Upper Volta
 
@@ -1162,13 +1156,11 @@ FRA_1815 = { 1815 1816 1817 } #Damergu
 
 ENG_1907 = { 1907 1908 1909 } #Gold Coast
 
-ENG_1910 = { 1910 1911 } #Ashanti
+ENG_1910 = { 1910 1911 1912 1913 } #Ashanti
 
-ENG_1912 = { 1912 1913 } #Wa
 
-GER_1914 = { 1914 1917 1918 } #East Togoland
+GER_1914 = { 1914 1917 1918 1916 1915 } #Togoland
 
-GER_1916 = { 1916 1915 } #West Togoland
 
 FRA_1919 = { 1919 1920 1921 1922 } #Dahomey
 
@@ -1184,37 +1176,32 @@ ENG_1923 = { 1923 1924 1925 1926 1927 } #Yoruba States
 
 ENG_1931 = { 1931 1932 1933 } #Niger Delta
 
-ENG_1934 = { 1934 1935 } #Igboland
+ENG_1934 = { 1934 1935 1936 } #Igboland
 
-ENG_1944 = { 1944 1942 1943 } #Gombe
 
-ENG_1950 = { 1950 1937 1936 } #Adamawa
+ENG_1950 = { 1950 1937 1944 1942 1943 } #Adamawa-Gombe
 
 ENG_1816 = { 1951 1952 1953 } #Bornu
 
 #Central Africa
 
-GER_1956 = { 1956 1957 } #Coastal Cameroons 
+GER_1956 = { 1956 1957 1958 1959 1960 1961 1963 1962 } #Cameroons
 
-GER_1960 = { 1960 1961 1963 } #North Cameroons 
 
-GER_1958 = { 1958 1959 } #South Cameroons 
 
-FRA_1962 = { 1962 1966 1967 1819 1964 } #East Cameroons 
 
 FRA_1824 = { 1824 1821 1825 1826 } #Chad 
 
-FRA_1818 = { 1818 1820 1822 1823 } #Wadai 
+FRA_1818 = { 1818 1820 1822 1823 1964 1819 } #Wadai
 
-FRA_1965 = { 1965 1968 1969 1970 1971 } #Ubangi-Shari 
+FRA_1965 = { 1965 1968 1969 1970 1971 1966 1967 } #Ubangi-Shari
 
-SPA_1955 = { 1955 1954 1973 } #Equatorial Guinea 
+SPA_1955 = { 1955 1954 } #Equatorial Guinea
 
 FRA_1978 = { 1977 1978 1980 1981 2624 } #Congo-Brazzaville 
 
-FRA_1972 = { 1972 1974 1975 1976 } #Gabon 
+FRA_1972 = { 1972 1974 1975 1976 1973 } #Gabon
 
-POR_2000 = { 2000 } #Cabinda 
 
 POR_1999 = { 1999 2001 } #North Angola 
 
