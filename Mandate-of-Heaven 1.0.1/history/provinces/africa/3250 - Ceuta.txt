@@ -1,5 +1,5 @@
-owner = HIS
-controller = HIS
+owner = ROM
+controller = ROM
 add_core = ROM
 trade_goods = sulphur
 life_rating = 35

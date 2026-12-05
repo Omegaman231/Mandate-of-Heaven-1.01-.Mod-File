@@ -1,4 +1,4 @@
-color = { 80 20 100 }
+color = { 160 30 100 }
 graphical_culture = AsianGC
 
 party = {

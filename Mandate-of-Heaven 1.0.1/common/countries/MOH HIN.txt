@@ -1,4 +1,4 @@
-color = { 190 90 50 }
+color = { 205 115 0 }
 graphical_culture = IndianGC
 
 party = {

@@ -1,5 +1,5 @@
-owner = MOE
-controller = MOE
-add_core = MOE
+owner = ROM
+controller = ROM
+add_core = ROM
 trade_goods = tobacco
 life_rating = 36

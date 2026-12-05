@@ -1,62 +1,72 @@
 1329 = {
 	aristocrats = {
-		culture = tibetan
+		culture = hindustani
 		religion = placeholder
-		size = 512
+		size = 374
 	}
 	aristocrats = {
-		culture = bengali
+		culture = tibetan
 		religion = placeholder
-		size = 112
+		size = 250
+	}
+	bureaucrats = {
+		culture = hindustani
+		religion = placeholder
+		size = 12
 	}
 	bureaucrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 20
+		size = 8
+	}
+	officers = {
+		culture = hindustani
+		religion = placeholder
+		size = 12
 	}
 	officers = {
 		culture = tibetan
 		religion = placeholder
-		size = 20
+		size = 8
+	}
+	clergymen = {
+		culture = hindustani
+		religion = placeholder
+		size = 224
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 307
+		size = 150
 	}
-	clergymen = {
-		culture = bengali
+	artisans = {
+		culture = hindustani
 		religion = placeholder
-		size = 67
+		size = 1634
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 2233
+		size = 1089
 	}
-	artisans = {
-		culture = bengali
+	soldiers = {
+		culture = hindustani
 		religion = placeholder
-		size = 490
+		size = 674
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 922
+		size = 450
 	}
-	soldiers = {
-		culture = bengali
+	farmers = {
+		culture = hindustani
 		religion = placeholder
-		size = 202
+		size = 17521
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 23945
-	}
-	farmers = {
-		culture = bengali
-		religion = placeholder
-		size = 5256
+		size = 11680
 	}
 }
