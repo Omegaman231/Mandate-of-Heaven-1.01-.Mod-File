@@ -62,7 +62,7 @@ country_event = {
 		inherit = MOE
 		TRI_1738 = { add_core = THIS }
 		TRI_1735 = { add_core = THIS }
-		TUR_902 = { add_core = THIS }
+		EGY_1757 = { add_core = THIS }
 		EGY_1745 = { add_core = THIS }
 		TUR_876 = { add_core = THIS }
 		TUR_884 = { add_core = THIS }

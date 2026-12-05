@@ -1,5 +1,6 @@
 owner = ROM
 controller = ROM
 add_core = ROM
+add_core = GAL
 trade_goods = silk
 life_rating = 33
