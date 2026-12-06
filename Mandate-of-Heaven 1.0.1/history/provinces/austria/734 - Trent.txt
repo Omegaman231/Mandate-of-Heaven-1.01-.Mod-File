@@ -1,5 +1,5 @@
-owner = GER
-controller = GER
-add_core = GER
+owner = ROM
+controller = ROM
+add_core = ROM
 trade_goods = grain
 life_rating = 35
