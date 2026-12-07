@@ -1005,14 +1005,14 @@ coffee_plantation = {
 cotton_plantation = {
 	template = RGO_template_farmers
 	output_goods = cotton 
-	value = 2.2
+	value = 2.42
 	farm = yes
 }
 
 fishing_wharf = {
 	template = RGO_template_farmers
 	output_goods = fish 
-	value = 3.33
+	value = 3.66
 	farm = yes
 }
 
@@ -1082,7 +1082,7 @@ sheep_ranch = {
 silkworm_ranch = {
 	template = RGO_template_farmers
 	output_goods = silk 
-	value = 0.25
+	value = 0.375
 	farm = yes
 }
 
@@ -1103,7 +1103,7 @@ tea_plantation = {
 timber_lodge = {
 	template = RGO_template_farmers
 	output_goods = timber 
-	value = 10
+	value = 11
 	farm = yes
 }
 
@@ -1117,7 +1117,7 @@ tobacco_plantation = {
 tropical_wood_lodge = {
 	template = RGO_template_labourers
 	output_goods = tropical_wood 
-	value = 4
+	value = 6
 	farm = yes
 }
 

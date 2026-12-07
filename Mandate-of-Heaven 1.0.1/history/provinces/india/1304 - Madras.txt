@@ -14,9 +14,4 @@ state_building = {
 	building = clipper_shipyard
 	upgrade = yes
 }
-state_building = {
-	level = 4
-	building = steamer_shipyard
-	upgrade = yes
-}
 fort = 1

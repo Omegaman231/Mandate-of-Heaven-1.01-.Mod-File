@@ -518,123 +518,123 @@ navy = {
 	}
 	ship = {
 		name = "Tamil Raider 1"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 2"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 3"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 4"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 5"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 6"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 7"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 8"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 9"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 10"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 11"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 12"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 13"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 14"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 15"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 16"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 17"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 18"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 19"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 20"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 21"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 22"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 23"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 24"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 25"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 26"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 27"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 28"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 29"
-		type = commerce_raider
+		type = frigate
 	}
 	ship = {
 		name = "Tamil Raider 30"
-		type = commerce_raider
+		type = frigate
 	}
 }
 leader = {
