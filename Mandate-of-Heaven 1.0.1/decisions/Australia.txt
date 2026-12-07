@@ -1,7 +1,7 @@
 political_decisions = {
 	claim_australia = {
 		potential = {
-			OR = { tag = MIN tag = NUS tag = JAP tag = TAM }
+			OR = { tag = MIN tag = NUS tag = JAP tag = TAM tag = CHI }
 			NOT = { has_global_flag = australia_claimed }
 		}
 		allow = {
