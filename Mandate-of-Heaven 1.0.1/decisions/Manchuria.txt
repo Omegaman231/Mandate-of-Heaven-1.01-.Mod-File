@@ -63,4 +63,24 @@ political_decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	man_integrate_mongolia = {
+		potential = {
+			tag = MAN
+			exists = MON
+			has_country_flag = northern_union
+			NOT = { year = 1860 }
+		}
+		allow = {
+			CHI_2608 = { owned_by = THIS } # Mongolia
+			CHI_1600 = { owned_by = THIS } # Xinjiang
+			RUS_1185 = { owned_by = THIS } # Semireche
+			RUS_1058 = { owned_by = THIS } # Ural
+			RUS_1063 = { owned_by = THIS } # Tomsk
+			RUS_1075 = { owned_by = THIS } # Irkutsk
+		}
+		effect = {
+			inherit = MON
+		}
+		ai_will_do = { factor = 1 }
+	}
 }
