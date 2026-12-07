@@ -1484,22 +1484,22 @@
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 1978
+		size = 3956
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 3579
+		size = 7158
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 738
+		size = 1476
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 39225
+		size = 78450
 	}
 }
 1497 = {
@@ -1568,22 +1568,22 @@
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 843
+		size = 1686
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 11318
+		size = 22636
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 936
+		size = 1872
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 28345
+		size = 56690
 	}
 }
 1499 = {
