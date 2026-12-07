@@ -106,22 +106,22 @@
 	soldiers = {
 		culture = mongolic
 		religion = placeholder
-		size = 688
+		size = 1025
 	}
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 151
+		size = 225
 	}
 	farmers = {
 		culture = mongolic
 		religion = placeholder
-		size = 56317
+		size = 55980
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 12362
+		size = 12288
 	}
 	craftsmen = {
 		culture = mongolic

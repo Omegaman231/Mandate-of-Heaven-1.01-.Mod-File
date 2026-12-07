@@ -2963,7 +2963,7 @@
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 750
+		size = 247
 	}
 	clergymen = {
 		culture = sogdian
@@ -2993,7 +2993,7 @@
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 34831
+		size = 35334
 	}
 }
 1053 = {
@@ -4110,22 +4110,22 @@
 	soldiers = {
 		culture = mongolic
 		religion = placeholder
-		size = 846
+		size = 1262
 	}
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 186
+		size = 277
 	}
 	farmers = {
 		culture = mongolic
 		religion = placeholder
-		size = 73232
+		size = 72816
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 16075
+		size = 15984
 	}
 }
 1079 = {
@@ -4162,22 +4162,22 @@
 	soldiers = {
 		culture = mongolic
 		religion = placeholder
-		size = 626
+		size = 933
 	}
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 137
+		size = 204
 	}
 	farmers = {
 		culture = mongolic
 		religion = placeholder
-		size = 54573
+		size = 54266
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 11979
+		size = 11912
 	}
 }
 1080 = {

@@ -33,7 +33,7 @@ political_decisions = {
 		}
 		allow = {
 			PAN_1225 = { owned_by = THIS }
-			PAN_1224 = { owned_by = THIS }
+			PAN_1224 = { OR = { owned_by = THIS owned_by = TIB } } # Kashmir
 			PAN_1227 = { owned_by = THIS }
 			SIN_1288 = { owned_by = THIS }
 		}

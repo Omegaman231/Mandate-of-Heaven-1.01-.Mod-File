@@ -2,7 +2,7 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 2146
+		size = 573
 	}
 	clergymen = {
 		culture = persian
@@ -32,7 +32,7 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 80659
+		size = 82232
 	}
 }
 1099 = {
@@ -79,12 +79,22 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 77939
+		size = 77399
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 17108
+		size = 16989
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 540
+	}
+	bureaucrats = {
+		culture = sogdian
+		religion = placeholder
+		size = 119
 	}
 }
 1100 = {
@@ -111,7 +121,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 49425
+		size = 49084
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 341
 	}
 }
 1101 = {
@@ -138,6 +153,11 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 56976
+		size = 56579
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 397
 	}
 }

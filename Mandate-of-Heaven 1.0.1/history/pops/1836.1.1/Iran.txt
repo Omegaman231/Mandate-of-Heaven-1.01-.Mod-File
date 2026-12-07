@@ -22,12 +22,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 211645
+		size = 210959
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 1000
+		size = 1686
 	}
 	officers = {
 		culture = persian
@@ -59,7 +59,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 36995
+		size = 36739
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 256
 	}
 }
 1110 = {
@@ -86,7 +91,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 42385
+		size = 42092
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 293
 	}
 }
 1111 = {
@@ -113,7 +123,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 43394
+		size = 43093
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 301
 	}
 }
 1114 = {
@@ -125,7 +140,7 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 200
+		size = 474
 	}
 	officers = {
 		culture = persian
@@ -150,7 +165,7 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 68032
+		size = 67758
 	}
 }
 1117 = {
@@ -197,22 +212,22 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 107771
+		size = 107234
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 25558
+		size = 25431
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 318
+		size = 855
 	}
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 70
+		size = 197
 	}
 	officers = {
 		culture = persian
@@ -269,12 +284,22 @@
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 19753
+		size = 19616
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 4336
+		size = 4306
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 137
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 30
 	}
 }
 1121 = {
@@ -286,7 +311,7 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 650
+		size = 1018
 	}
 	officers = {
 		culture = persian
@@ -311,7 +336,7 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 107234
+		size = 106866
 	}
 }
 1122 = {
@@ -338,7 +363,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 71555
+		size = 70964
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 591
 	}
 }
 1123 = {
@@ -365,7 +395,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 7239
+		size = 7172
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 67
 	}
 }
 1127 = {
@@ -377,7 +412,7 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 350
+		size = 645
 	}
 	officers = {
 		culture = persian
@@ -402,7 +437,7 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 75123
+		size = 74828
 	}
 }
 1128 = {
@@ -441,7 +476,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 59369
+		size = 58918
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 451
 	}
 }
 1132 = {
@@ -488,17 +528,17 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 68106
+		size = 67718
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 14950
+		size = 14865
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 106
+		size = 494
 	}
 	officers = {
 		culture = persian
@@ -509,6 +549,11 @@
 		culture = arab
 		religion = placeholder
 		size = 23
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 85
 	}
 }
 1135 = {
@@ -555,22 +600,22 @@
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 117280
+		size = 116553
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 17163
+		size = 17057
 	}
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 246
+		size = 973
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 54
+		size = 160
 	}
 	officers = {
 		culture = arab
@@ -632,12 +677,22 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 68314
+		size = 67840
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 14996
+		size = 14892
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 474
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 104
 	}
 }
 1140 = {
@@ -654,7 +709,7 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 164
+		size = 231
 	}
 	officers = {
 		culture = persian
@@ -699,12 +754,17 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 28717
+		size = 28650
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 6304
+		size = 6289
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 15
 	}
 }
 1144 = {
@@ -721,7 +781,7 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 82
+		size = 195
 	}
 	officers = {
 		culture = persian
@@ -766,12 +826,17 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 25832
+		size = 25719
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 5670
+		size = 5645
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 25
 	}
 }
 1145 = {
@@ -798,7 +863,12 @@
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 40129
+		size = 39845
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 284
 	}
 }
 1146 = {
@@ -845,12 +915,22 @@
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 63604
+		size = 63164
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 13962
+		size = 13865
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 440
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 97
 	}
 }
 1147 = {
@@ -867,12 +947,12 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 638
+		size = 1124
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 140
+		size = 254
 	}
 	officers = {
 		culture = persian
@@ -917,12 +997,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 137671
+		size = 137185
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 32119
+		size = 32005
 	}
 }
 1148 = {
@@ -949,7 +1029,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 50842
+		size = 50480
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 362
 	}
 }
 1149 = {
@@ -976,7 +1061,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 41211
+		size = 40925
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 286
 	}
 }
 1150 = {
@@ -1023,11 +1113,21 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 69666
+		size = 69180
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 15292
+		size = 15185
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 486
+	}
+	bureaucrats = {
+		culture = sogdian
+		religion = placeholder
+		size = 107
 	}
 }

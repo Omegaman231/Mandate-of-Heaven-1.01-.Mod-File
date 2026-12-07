@@ -13,4 +13,24 @@ political_decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	chinese_borderlands = {
+		potential = {
+			NOT = { has_country_flag = chinese_borderlands }
+			OR = {
+				1586 = { is_core = THIS } # Yazhou
+				1582 = { is_core = THIS } # Longan
+				1578 = { is_core = THIS } # Chengdu
+				1580 = { is_core = THIS } # Jiading
+				1585 = { is_core = THIS } # Yibin
+			}
+		}
+		allow = {
+			CHI_1578 = { owned_by = THIS } # Sichuan
+		}
+		effect = {
+			set_country_flag = chinese_borderlands
+			CHI_1578 = { add_core = THIS } # Sichuan
+		}
+		ai_will_do = { factor = 1 }
+	}
 }

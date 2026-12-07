@@ -153,4 +153,41 @@ political_decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	pal_embrace_phoenicians = {
+		potential = {
+			tag = PAL
+			NOT = { has_country_flag = embraced_phoenicians }
+		}
+		allow = {
+			owns = 1731 # Tripoli
+			TUN_1726 = { owned_by = THIS } # Tunisia
+		}
+		effect = {
+			set_country_flag = embraced_phoenicians
+			add_accepted_culture = berber
+			TRI_1738 = { add_core = THIS } # Libya
+			TUN_1726 = { add_core = THIS } # Tunisia
+			ALD_1700 = { add_core = THIS } # Algiers
+			MOR_1693 = { add_core = THIS } # Morocco
+		}
+		ai_will_do = { factor = 1 }
+	}
+	pal_replace_governor_asia = {
+		potential = {
+			tag = PAL
+			NOT = { has_country_flag = replaced_governor_asia }
+			NOT = { 869 = { is_core = PAL } } # Izmir
+		}
+		allow = {
+			TUR_863 = { owned_by = THIS } # Hudavendigar
+			TUR_876 = { owned_by = THIS } # Ankara
+		}
+		effect = {
+			set_country_flag = replaced_governor_asia
+			prestige = 10
+			TUR_863 = { add_core = THIS } # Hudavendigar
+			TUR_876 = { add_core = THIS } # Ankara
+		}
+		ai_will_do = { factor = 1 }
+	}
 }

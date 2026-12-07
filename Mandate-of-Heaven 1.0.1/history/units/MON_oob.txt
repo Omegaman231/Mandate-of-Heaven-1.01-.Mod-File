@@ -88,7 +88,7 @@ army = {
 	regiment = {
 		name = "17. Mongol Regiment"
 		type = artillery
-		home = 1534
+		home = 1078
 	}
 	regiment = {
 		name = "18. Mongol Regiment"

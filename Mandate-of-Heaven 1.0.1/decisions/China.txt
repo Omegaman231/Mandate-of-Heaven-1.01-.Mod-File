@@ -43,6 +43,7 @@ political_decisions = {
 				owns = 1578
 				owns = 2221
 				owns = 1604
+				owns = 1549 # Jiujiang
 			}
 		}
 		effect = {

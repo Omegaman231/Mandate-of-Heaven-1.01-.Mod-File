@@ -74,12 +74,22 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 16031
+		size = 15904
 	}
 	farmers = {
 		culture = punjabi
 		religion = placeholder
-		size = 3519
+		size = 3491
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 127
+	}
+	bureaucrats = {
+		culture = punjabi
+		religion = placeholder
+		size = 28
 	}
 }
 1220 = {
@@ -106,7 +116,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 13013
+		size = 12916
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 97
 	}
 }
 1221 = {
@@ -123,12 +138,12 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 410
+		size = 102
 	}
 	bureaucrats = {
 		culture = punjabi
 		religion = placeholder
-		size = 90
+		size = 22
 	}
 	officers = {
 		culture = persian
@@ -168,12 +183,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 13369
+		size = 13677
 	}
 	farmers = {
 		culture = punjabi
 		religion = placeholder
-		size = 2934
+		size = 3002
 	}
 }
 1222 = {
@@ -190,7 +205,7 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 40
+		size = 161
 	}
 	officers = {
 		culture = persian
@@ -230,12 +245,17 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 22031
+		size = 21910
 	}
 	farmers = {
 		culture = punjabi
 		religion = placeholder
-		size = 4836
+		size = 4810
+	}
+	bureaucrats = {
+		culture = punjabi
+		religion = placeholder
+		size = 26
 	}
 }
 1223 = {

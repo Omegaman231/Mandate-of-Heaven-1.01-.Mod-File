@@ -2,12 +2,12 @@
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 1248
+		size = 394
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 274
+		size = 87
 	}
 	clergymen = {
 		culture = sogdian
@@ -62,12 +62,12 @@
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 49667
+		size = 50521
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 10902
+		size = 11089
 	}
 }
 1091 = {
@@ -218,12 +218,22 @@
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 27531
+		size = 27340
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 6043
+		size = 6001
+	}
+	bureaucrats = {
+		culture = sogdian
+		religion = placeholder
+		size = 191
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 42
 	}
 }
 1094 = {

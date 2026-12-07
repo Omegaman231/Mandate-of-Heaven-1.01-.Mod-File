@@ -12,12 +12,12 @@
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 4872
+		size = 462
 	}
 	bureaucrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1068
+		size = 101
 	}
 	officers = {
 		culture = persian
@@ -62,12 +62,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 53725
+		size = 58135
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 11793
+		size = 12760
 	}
 }
 901 = {
@@ -94,7 +94,12 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 85801
+		size = 85213
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 588
 	}
 }
 902 = {
@@ -265,12 +270,22 @@
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 28274
+		size = 28080
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 6206
+		size = 6163
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 194
+	}
+	bureaucrats = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 43
 	}
 }
 905 = {
@@ -386,7 +401,7 @@
 	bureaucrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 172
+		size = 94
 	}
 	clergymen = {
 		culture = eastern_roman
@@ -406,6 +421,6 @@
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 13666
+		size = 13744
 	}
 }

@@ -1,5 +1,6 @@
-owner = MON
-controller = MON
+owner = ZHA
+controller = ZHA
 add_core = MON
+add_core = ZHA
 trade_goods = wool
 life_rating = 35

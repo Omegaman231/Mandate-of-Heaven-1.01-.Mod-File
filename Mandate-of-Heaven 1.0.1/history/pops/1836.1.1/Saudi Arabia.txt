@@ -404,7 +404,7 @@
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 37
+		size = 209
 	}
 	officers = {
 		culture = arab
@@ -429,7 +429,7 @@
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 29254
+		size = 29082
 	}
 }
 1164 = {
@@ -456,7 +456,12 @@
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 30490
+		size = 30273
+	}
+	bureaucrats = {
+		culture = arab
+		religion = placeholder
+		size = 217
 	}
 }
 2586 = {
