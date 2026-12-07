@@ -37,6 +37,7 @@ political_decisions = {
 		}
 		allow = {
 			war = no
+			NOT = { truce_with = PER }
 			TUR = { all_core = { owned_by = THIS } }
 		}
 		effect = {
