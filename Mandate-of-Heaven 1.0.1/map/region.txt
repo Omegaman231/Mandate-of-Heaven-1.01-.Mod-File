@@ -881,9 +881,9 @@ CHI_1499 = { 1493 1500 1494 1497 1501 } #Guangdong
 
 CHI_1487 = { 1487 1484 1486 1482 1483 } #Fujian
 
-CHI_1611 = { 1611 1607 1610 1609 1604 1605 } #Zhejiang
+CHI_1611 = { 1611 1607 1610 1609 1604 } #Zhejiang
 
-CHI_1539 = { 2221 1539 1477 1537 1544 } #Suzhou
+CHI_1539 = { 2221 1539 1477 1537 1544 1538 } #Suzhou
 
 CHI_1476 = { 1476 1477 1536 1540 1541 1542 1543 } #Jiangsu
 
@@ -1449,9 +1449,9 @@ CHI_1569 = { 1569 } #Weihaiwei
 
 CHI_1566 = { 1566 } #Qingdao
 
-CHI_1538 = { 1538 } #Shanghai
+ZEN_1177 = { 1177 } #New Taipei
 
-CHI_1606 = { 1606 } #Jiaxing
+CHI_1606 = { 1606 1605 } #Jiaxing
 
 CHI_1608 = { 1608 } #Ningbo
 
@@ -1472,4 +1472,3 @@ CHI_3249 = { 3249 1495 1502 } #South Guangxi
 #South America
 
 #Bolivia
-ZEN_1177 = { 1177 } #New Taipei

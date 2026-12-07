@@ -126,52 +126,52 @@
 }
 1472 = {
 	aristocrats = {
-		culture = south_chinese
+		culture = ne_chinese
 		religion = placeholder
 		size = 2693
 	}
 	aristocrats = {
-		culture = ne_chinese
+		culture = south_chinese
 		religion = placeholder
 		size = 591
 	}
 	clergymen = {
-		culture = south_chinese
+		culture = ne_chinese
 		religion = placeholder
 		size = 1383
 	}
 	clergymen = {
-		culture = ne_chinese
+		culture = south_chinese
 		religion = placeholder
 		size = 303
 	}
 	artisans = {
-		culture = south_chinese
-		religion = placeholder
-		size = 10942
-	}
-	artisans = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 2401
+		size = 10941
+	}
+	artisans = {
+		culture = south_chinese
+		religion = placeholder
+		size = 2402
 	}
 	soldiers = {
-		culture = south_chinese
+		culture = ne_chinese
 		religion = placeholder
 		size = 1371
 	}
 	soldiers = {
-		culture = ne_chinese
+		culture = south_chinese
 		religion = placeholder
 		size = 301
 	}
 	farmers = {
-		culture = south_chinese
+		culture = ne_chinese
 		religion = placeholder
 		size = 120384
 	}
 	farmers = {
-		culture = ne_chinese
+		culture = south_chinese
 		religion = placeholder
 		size = 26426
 	}
@@ -180,62 +180,62 @@
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 6285
+		size = 5211
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 262
+		size = 1336
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3226
+		size = 2674
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 134
+		size = 686
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 25904
+		size = 21477
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 1079
+		size = 5506
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3232
+		size = 2680
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 135
+		size = 687
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 251577
+		size = 208585
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 10482
+		size = 53474
 	}
 	craftsmen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 32047
+		size = 26570
 	}
 	craftsmen = {
 		culture = yue
 		religion = placeholder
-		size = 1335
+		size = 6812
 	}
 }
 1474 = {
@@ -304,32 +304,62 @@
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 6450
+		size = 5606
+	}
+	aristocrats = {
+		culture = yue
+		religion = placeholder
+		size = 844
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3240
+		size = 2816
+	}
+	clergymen = {
+		culture = yue
+		religion = placeholder
+		size = 424
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 25902
+		size = 22513
+	}
+	artisans = {
+		culture = yue
+		religion = placeholder
+		size = 3389
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3240
+		size = 2816
+	}
+	soldiers = {
+		culture = yue
+		religion = placeholder
+		size = 424
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 252409
+		size = 219380
+	}
+	farmers = {
+		culture = yue
+		religion = placeholder
+		size = 33029
 	}
 	craftsmen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 32159
+		size = 27951
+	}
+	craftsmen = {
+		culture = yue
+		religion = placeholder
+		size = 4208
 	}
 }
 1476 = {
@@ -3661,59 +3691,114 @@
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 863
+		size = 518
+	}
+	aristocrats = {
+		culture = yue
+		religion = placeholder
+		size = 345
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 447
+		size = 268
+	}
+	clergymen = {
+		culture = yue
+		religion = placeholder
+		size = 179
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3559
+		size = 2135
+	}
+	artisans = {
+		culture = yue
+		religion = placeholder
+		size = 1424
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 447
+		size = 268
+	}
+	soldiers = {
+		culture = yue
+		religion = placeholder
+		size = 179
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 39167
+		size = 23500
+	}
+	farmers = {
+		culture = yue
+		religion = placeholder
+		size = 15667
 	}
 }
 1539 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 7432
+		size = 6305
+	}
+	aristocrats = {
+		culture = yue
+		religion = placeholder
+		size = 1127
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3742
+		size = 3175
+	}
+	clergymen = {
+		culture = yue
+		religion = placeholder
+		size = 567
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 29808
+		size = 25290
+	}
+	artisans = {
+		culture = yue
+		religion = placeholder
+		size = 4518
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3727
+		size = 3162
+	}
+	soldiers = {
+		culture = yue
+		religion = placeholder
+		size = 565
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 305533
+		size = 259220
+	}
+	farmers = {
+		culture = yue
+		religion = placeholder
+		size = 46313
 	}
 	craftsmen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 22356
+		size = 18967
+	}
+	craftsmen = {
+		culture = yue
+		religion = placeholder
+		size = 3389
 	}
 }
 1540 = {
@@ -4302,62 +4387,62 @@
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 4002
+		size = 3134
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 348
+		size = 1216
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 2015
+		size = 1578
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 175
+		size = 612
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 16096
+		size = 12605
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 1400
+		size = 4891
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 2021
+		size = 1583
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 176
+		size = 614
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 169014
+		size = 132350
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 14697
+		size = 51361
 	}
 	craftsmen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 8055
+		size = 6307
 	}
 	craftsmen = {
 		culture = yue
 		religion = placeholder
-		size = 700
+		size = 2448
 	}
 }
 1552 = {
@@ -6198,361 +6283,436 @@
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 2405
+		size = 1744
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 100
+		size = 761
 	}
 	bureaucrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1843
+		size = 1337
 	}
 	bureaucrats = {
 		culture = yue
 		religion = placeholder
-		size = 77
+		size = 583
 	}
 	officers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 734
+		size = 533
 	}
 	officers = {
 		culture = yue
 		religion = placeholder
-		size = 31
+		size = 232
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1224
+		size = 888
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 51
+		size = 387
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 25576
+		size = 18552
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 1065
+		size = 8089
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1368
+		size = 992
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 57
+		size = 433
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 89782
+		size = 65128
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 3742
+		size = 28396
 	}
 }
 1605 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 867
+		size = 506
+	}
+	aristocrats = {
+		culture = yue
+		religion = placeholder
+		size = 361
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 445
+		size = 260
+	}
+	clergymen = {
+		culture = yue
+		religion = placeholder
+		size = 185
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 3523
+		size = 2054
+	}
+	artisans = {
+		culture = yue
+		religion = placeholder
+		size = 1469
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 445
+		size = 260
+	}
+	soldiers = {
+		culture = yue
+		religion = placeholder
+		size = 185
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 38756
+		size = 22601
+	}
+	farmers = {
+		culture = yue
+		religion = placeholder
+		size = 16155
 	}
 }
 1606 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 706
+		size = 445
+	}
+	aristocrats = {
+		culture = yue
+		religion = placeholder
+		size = 261
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 359
+		size = 226
+	}
+	clergymen = {
+		culture = yue
+		religion = placeholder
+		size = 133
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 2904
+		size = 1832
+	}
+	artisans = {
+		culture = yue
+		religion = placeholder
+		size = 1072
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 369
+		size = 233
+	}
+	soldiers = {
+		culture = yue
+		religion = placeholder
+		size = 136
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 31952
+		size = 20156
+	}
+	farmers = {
+		culture = yue
+		religion = placeholder
+		size = 11796
 	}
 }
 1607 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 2576
+		size = 1626
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 491
+		size = 1441
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1298
+		size = 819
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 247
+		size = 726
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 10403
+		size = 6564
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 1981
+		size = 5820
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1316
+		size = 831
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 251
+		size = 736
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 114438
+		size = 72205
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 21798
+		size = 64031
 	}
 }
 1608 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1725
+		size = 725
+	}
+	aristocrats = {
+		culture = yue
+		religion = placeholder
+		size = 1000
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 870
+		size = 365
+	}
+	clergymen = {
+		culture = yue
+		religion = placeholder
+		size = 505
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 6936
+		size = 2913
+	}
+	artisans = {
+		culture = yue
+		religion = placeholder
+		size = 4023
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 870
+		size = 365
+	}
+	soldiers = {
+		culture = yue
+		religion = placeholder
+		size = 505
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 76299
+		size = 32046
+	}
+	farmers = {
+		culture = yue
+		religion = placeholder
+		size = 44253
 	}
 }
 1609 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1231
+		size = 590
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 51
+		size = 692
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 634
+		size = 304
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 26
+		size = 356
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 5023
+		size = 2407
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 209
+		size = 2825
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 634
+		size = 304
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 26
+		size = 356
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 55262
+		size = 26480
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 2303
+		size = 31085
 	}
 }
 1610 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 2318
+		size = 554
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 202
+		size = 1966
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1159
+		size = 277
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 101
+		size = 983
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 9296
+		size = 2223
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 808
+		size = 7881
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1166
+		size = 279
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 101
+		size = 988
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 102256
+		size = 24453
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 8892
+		size = 86695
 	}
 }
 1611 = {
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 1785
+		size = 892
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 839
+		size = 1732
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 902
+		size = 451
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 424
+		size = 875
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 7217
+		size = 3608
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 3396
+		size = 7005
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 902
+		size = 451
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 424
+		size = 875
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 79175
+		size = 39588
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 37260
+		size = 76847
 	}
 }
 1612 = {

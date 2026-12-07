@@ -1,0 +1,32 @@
+# Mandate of Heaven - Beijing falls to the steppe
+country_event = {
+	id = 950400
+	title = "moh_beijing_falls_title"
+	desc = "moh_beijing_falls_desc"
+	picture = "war_ended"
+
+	trigger = {
+		owns = 1612 # Beijing
+		1612 = { OR = { controlled_by = MON controlled_by = MAN } }
+		NOT = { tag = MON }
+		NOT = { tag = MAN }
+		NOT = { tag = CHI }
+		NOT = { has_country_flag = beijing_has_fallen }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "moh_beijing_falls_opt"
+		set_country_flag = beijing_has_fallen
+		war_exhaustion = 10
+		any_owned = {
+			any_pop = {
+				limit = { culture = ne_chinese }
+				militancy = 4
+			}
+		}
+	}
+}

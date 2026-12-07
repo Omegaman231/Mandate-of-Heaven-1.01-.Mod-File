@@ -16,6 +16,7 @@ political_decisions = {
 	chinese_borderlands = {
 		potential = {
 			NOT = { has_country_flag = chinese_borderlands }
+			NOT = { tag = CHI }
 			OR = {
 				1586 = { is_core = THIS } # Yazhou
 				1582 = { is_core = THIS } # Longan

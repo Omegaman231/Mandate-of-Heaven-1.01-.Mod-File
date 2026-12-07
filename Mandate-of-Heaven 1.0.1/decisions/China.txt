@@ -43,7 +43,6 @@ political_decisions = {
 				owns = 1578
 				owns = 2221
 				owns = 1604
-				owns = 1549 # Jiujiang
 			}
 		}
 		effect = {
@@ -67,6 +66,42 @@ political_decisions = {
 			war = no
 		}
 		effect = {
+			# cores for the founding nation (before it becomes China)
+			CHI_1473 = { add_core = THIS }
+			CHI_1472 = { add_core = THIS }
+			CHI_1476 = { add_core = THIS }
+			CHI_1487 = { add_core = THIS }
+			CHI_1490 = { add_core = THIS }
+			CHI_1499 = { add_core = THIS }
+			CHI_1496 = { add_core = THIS }
+			CHI_1498 = { add_core = THIS }
+			CHI_1513 = { add_core = THIS }
+			CHI_1516 = { add_core = THIS }
+			CHI_1523 = { add_core = THIS }
+			CHI_1529 = { add_core = THIS }
+			CHI_1539 = { add_core = THIS }
+			CHI_1538 = { add_core = THIS }
+			CHI_1550 = { add_core = THIS }
+			CHI_2062 = { add_core = THIS }
+			CHI_1614 = { add_core = THIS }
+			CHI_1563 = { add_core = THIS }
+			CHI_1566 = { add_core = THIS }
+			CHI_1569 = { add_core = THIS }
+			CHI_1618 = { add_core = THIS }
+			CHI_1613 = { add_core = THIS }
+			CHI_1576 = { add_core = THIS }
+			CHI_1581 = { add_core = THIS }
+			CHI_1611 = { add_core = THIS }
+			CHI_1606 = { add_core = THIS }
+			CHI_1608 = { add_core = THIS }
+			CHI_3249 = { add_core = THIS }
+			CHI_1481 = { add_core = THIS } # Liaoning
+			CHI_1532 = { add_core = THIS } # Inner Mongolia
+			CHI_1578 = { add_core = THIS } # Sichuan
+			CHI_1601 = { add_core = THIS } # Yunnan
+			CHI_2562 = { add_core = THIS } # Formosa
+			CHI_1501 = { add_core = THIS } # Hainan
+			CHI_1504 = { add_core = THIS } # North Guangxi
 			change_tag = CHI
 			prestige = 50
 			add_accepted_culture = ne_chinese
@@ -75,7 +110,6 @@ political_decisions = {
 			CHI_1473 = { add_core = CHI }
 			CHI_1472 = { add_core = CHI }
 			CHI_1476 = { add_core = CHI }
-			1481 = { add_core = CHI }
 			CHI_1487 = { add_core = CHI }
 			CHI_1490 = { add_core = CHI }
 			CHI_1499 = { add_core = CHI }
@@ -101,15 +135,68 @@ political_decisions = {
 			CHI_1606 = { add_core = CHI }
 			CHI_1608 = { add_core = CHI }
 			CHI_3249 = { add_core = CHI }
-			1503 = { add_core = CHI }
-			1504 = { add_core = CHI }
-			1527 = { add_core = CHI }
-			1530 = { add_core = CHI }
-			1578 = { add_core = CHI }
-			1580 = { add_core = CHI }
-			1585 = { add_core = CHI }
-			2525 = { add_core = CHI }
-			3282 = { add_core = CHI }
+			CHI_1481 = { add_core = CHI } # Liaoning
+			CHI_1532 = { add_core = CHI } # Inner Mongolia
+			CHI_1578 = { add_core = CHI } # Sichuan
+			CHI_1601 = { add_core = CHI } # Yunnan
+			CHI_2562 = { add_core = CHI } # Formosa
+			CHI_1501 = { add_core = CHI } # Hainan
+			CHI_1504 = { add_core = CHI } # North Guangxi
+		}
+		ai_will_do = { factor = 1 }
+	}
+	second_dynasty = {
+		potential = {
+			OR = { tag = QIN tag = ZHA tag = CHU tag = MIN tag = JAP tag = KOR tag = MON tag = MAN }
+			exists = CHI
+			NOT = { has_country_flag = second_dynasty }
+		}
+		allow = {
+			owns = 1612
+			owns = 1578
+			owns = 1604
+			owns = 1510
+			owns = 2221
+			owns = 1559
+			war = no
+		}
+		effect = {
+			set_country_flag = second_dynasty
+			CHI_1473 = { add_core = THIS }
+			CHI_1472 = { add_core = THIS }
+			CHI_1476 = { add_core = THIS }
+			CHI_1487 = { add_core = THIS }
+			CHI_1490 = { add_core = THIS }
+			CHI_1499 = { add_core = THIS }
+			CHI_1496 = { add_core = THIS }
+			CHI_1498 = { add_core = THIS }
+			CHI_1513 = { add_core = THIS }
+			CHI_1516 = { add_core = THIS }
+			CHI_1523 = { add_core = THIS }
+			CHI_1529 = { add_core = THIS }
+			CHI_1539 = { add_core = THIS }
+			CHI_1538 = { add_core = THIS }
+			CHI_1550 = { add_core = THIS }
+			CHI_2062 = { add_core = THIS }
+			CHI_1614 = { add_core = THIS }
+			CHI_1563 = { add_core = THIS }
+			CHI_1566 = { add_core = THIS }
+			CHI_1569 = { add_core = THIS }
+			CHI_1618 = { add_core = THIS }
+			CHI_1613 = { add_core = THIS }
+			CHI_1576 = { add_core = THIS }
+			CHI_1581 = { add_core = THIS }
+			CHI_1611 = { add_core = THIS }
+			CHI_1606 = { add_core = THIS }
+			CHI_1608 = { add_core = THIS }
+			CHI_3249 = { add_core = THIS }
+			CHI_1481 = { add_core = THIS } # Liaoning
+			CHI_1532 = { add_core = THIS } # Inner Mongolia
+			CHI_1578 = { add_core = THIS } # Sichuan
+			CHI_1601 = { add_core = THIS } # Yunnan
+			CHI_2562 = { add_core = THIS } # Formosa
+			CHI_1501 = { add_core = THIS } # Hainan
+			CHI_1504 = { add_core = THIS } # North Guangxi
 		}
 		ai_will_do = { factor = 1 }
 	}
