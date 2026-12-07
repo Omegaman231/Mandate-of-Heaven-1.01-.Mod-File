@@ -25,7 +25,9 @@ political_decisions = {
 			}
 		}
 		allow = {
-			CHI_1578 = { owned_by = THIS } # Sichuan
+			owns = 1586 # Yazhou
+			owns = 1585 # Yibin
+			owns = 1578 # Chengdu
 		}
 		effect = {
 			set_country_flag = chinese_borderlands

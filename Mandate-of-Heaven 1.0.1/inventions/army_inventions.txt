@@ -1900,6 +1900,27 @@ personnel_category_tables = {
 	}
 }
 
+qin_firepower = {
+	limit = { military_plans = 1 }
+	chance = {
+		base = 0
+	}
+	effect = {
+		army_base = {
+			supply_consumption = -0.20
+		}
+		artillery = {
+			support = 0.20
+		}
+		artillery_defensive = {
+			support = 0.20
+		}
+		artillery_offensive = {
+			support = 0.20
+		}
+	}
+}
+
 #military_statistics
 ammunition_area_effect_calculations = {
 	limit = { military_statistics = 1 }
