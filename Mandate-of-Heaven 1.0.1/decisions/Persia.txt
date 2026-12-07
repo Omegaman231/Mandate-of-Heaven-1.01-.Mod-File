@@ -23,6 +23,14 @@ political_decisions = {
 			GRE_837 = { add_core = THIS }
 			TUR_805 = { add_core = THIS }
 			TUR_860 = { add_core = THIS }
+			EGY_1745 = { add_core = THIS } # Lower Egypt
+			EGY_1767 = { add_core = THIS } # Upper Egypt
+			EGY_1757 = { add_core = THIS } # Sinai
+			EGY_921 = { add_core = THIS } # Palestine
+			900 = { add_core = THIS } # Antioch
+			TUR_884 = { add_core = THIS } # Trabzon
+			TUR_885 = { add_core = THIS } # Kars
+			TUR_889 = { add_core = THIS } # Diyarbakir
 		}
 		ai_will_do = { factor = 1 }
 	}
