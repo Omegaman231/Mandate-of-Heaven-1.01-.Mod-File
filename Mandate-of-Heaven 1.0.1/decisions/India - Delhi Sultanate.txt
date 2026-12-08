@@ -1,0 +1,35 @@
+political_decisions = {
+	form_hindustan = {
+		potential = {
+			tag = DEL
+			NOT = { exists = HIN }
+		}
+		allow = {
+			OR = {
+				AND = {
+					year = 1850
+					NOT = { exists = PEN }
+					NOT = { exists = BEN }
+				}
+				year = 1865
+			}
+			war = no
+		}
+		effect = {
+			any_country = {
+				limit = {
+					tag = RAJ
+					vassal_of = THIS
+				}
+				all_core = { add_core = THIS }
+				annex_to = THIS
+			}
+			DEL = { all_core = { add_core = HIN remove_core = DEL } }
+			change_tag = HIN
+			prestige = 25
+			add_accepted_culture = punjabi
+			add_accepted_culture = bengali
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

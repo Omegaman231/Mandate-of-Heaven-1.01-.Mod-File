@@ -12,8 +12,6 @@ political_decisions = {
 					OR = {
 						owned_by = THIS
 						province_id = 1585
-						province_id = 1505
-						province_id = 1507
 					}
 				}
 			}
@@ -28,16 +26,16 @@ political_decisions = {
 			CHA = { all_core = { owned_by = THIS } }
 		}
 		effect = {
-			THA = { all_core = { add_core = KHM } }
+			THA = { all_core = { add_core = KHM remove_core = THA } }
 			DIA = { all_core = { add_core = KHM } }
 			VIE = { all_core = { add_core = KHM } }
 			CHA = { all_core = { add_core = KHM } }
 			BUR_1339 = { add_core = KHM }
-			ENG_1258 = { add_core = KHM }
 			1345 = { add_core = KHM }
 			ENG_1384 = { add_core = KHM }
 			CHI_1601 = { add_core = KHM }
 			CHI_3249 = { add_core = KHM }
+			CHI_1501 = { add_core = KHM }
 			prestige = 25
 			change_tag = KHM
 			add_accepted_culture = burman

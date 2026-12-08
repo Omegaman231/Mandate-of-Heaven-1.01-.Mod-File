@@ -102,6 +102,7 @@ political_decisions = {
 			CHI_2562 = { add_core = THIS } # Formosa
 			CHI_1501 = { add_core = THIS } # Hainan
 			CHI_1504 = { add_core = THIS } # North Guangxi
+			all_core = { add_core = CHI remove_core = THIS }
 			change_tag = CHI
 			prestige = 50
 			add_accepted_culture = ne_chinese

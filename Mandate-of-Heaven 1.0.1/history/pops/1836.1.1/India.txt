@@ -2057,52 +2057,52 @@
 }
 1259 = {
 	aristocrats = {
-		culture = burman
-		religion = placeholder
-		size = 478
-	}
-	aristocrats = {
 		culture = bengali
 		religion = placeholder
-		size = 104
+		size = 477
+	}
+	aristocrats = {
+		culture = burman
+		religion = placeholder
+		size = 105
 	}
 	clergymen = {
-		culture = burman
+		culture = bengali
 		religion = placeholder
 		size = 610
 	}
 	clergymen = {
-		culture = bengali
+		culture = burman
 		religion = placeholder
 		size = 134
 	}
 	artisans = {
-		culture = burman
+		culture = bengali
 		religion = placeholder
 		size = 4473
 	}
 	artisans = {
-		culture = bengali
+		culture = burman
 		religion = placeholder
 		size = 982
 	}
 	soldiers = {
-		culture = burman
-		religion = placeholder
-		size = 655
-	}
-	soldiers = {
 		culture = bengali
 		religion = placeholder
-		size = 143
+		size = 654
+	}
+	soldiers = {
+		culture = burman
+		religion = placeholder
+		size = 144
 	}
 	farmers = {
-		culture = burman
+		culture = bengali
 		religion = placeholder
 		size = 48440
 	}
 	farmers = {
-		culture = bengali
+		culture = burman
 		religion = placeholder
 		size = 10633
 	}
@@ -5588,54 +5588,54 @@
 }
 2566 = {
 	aristocrats = {
-		culture = bengali
+		culture = burman
 		religion = placeholder
 		size = 389
 	}
 	aristocrats = {
-		culture = burman
+		culture = bengali
 		religion = placeholder
 		size = 85
 	}
 	clergymen = {
-		culture = bengali
+		culture = burman
 		religion = placeholder
 		size = 531
 	}
 	clergymen = {
-		culture = burman
+		culture = bengali
 		religion = placeholder
 		size = 116
 	}
 	artisans = {
-		culture = bengali
+		culture = burman
 		religion = placeholder
 		size = 4362
 	}
 	artisans = {
-		culture = burman
+		culture = bengali
 		religion = placeholder
 		size = 957
 	}
 	soldiers = {
-		culture = bengali
+		culture = burman
 		religion = placeholder
 		size = 566
 	}
 	soldiers = {
-		culture = burman
+		culture = bengali
 		religion = placeholder
 		size = 124
 	}
 	farmers = {
-		culture = bengali
-		religion = placeholder
-		size = 48065
-	}
-	farmers = {
 		culture = burman
 		religion = placeholder
-		size = 10550
+		size = 48064
+	}
+	farmers = {
+		culture = bengali
+		religion = placeholder
+		size = 10551
 	}
 }
 3251 = {

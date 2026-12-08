@@ -1,0 +1,29 @@
+political_decisions = {
+	form_deccan_empire = {
+		potential = {
+			tag = KAR
+			NOT = { exists = DEC }
+		}
+		allow = {
+			owns = 1236
+			war = no
+		}
+		effect = {
+			any_country = {
+				limit = {
+					tag = RAJ
+					vassal_of = THIS
+				}
+				all_core = { add_core = THIS }
+				annex_to = THIS
+			}
+			ENG_1297 = { add_core = DEC }
+			GOA_1303 = { add_core = DEC }
+			KAR = { all_core = { add_core = DEC remove_core = KAR } }
+			change_tag = DEC
+			prestige = 25
+			add_accepted_culture = hindustani
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

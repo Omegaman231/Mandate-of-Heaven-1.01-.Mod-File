@@ -1,0 +1,93 @@
+political_decisions = {
+	impress_bengal = {
+		potential = {
+			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			exists = BEN
+			NOT = { has_country_flag = integrate_bengal }
+		}
+		allow = {
+			year = 1845
+			war = no
+			BEN = { vassal_of = THIS }
+			BEN = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { vassal_of = THIS }
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = integrate_bengal
+			BEN = { all_core = { add_core = THIS } }
+			inherit = BEN
+		}
+		ai_will_do = { factor = 1 }
+	}
+	impress_punjab = {
+		potential = {
+			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			exists = PEN
+			NOT = { has_country_flag = integrate_punjab }
+		}
+		allow = {
+			year = 1845
+			war = no
+			PEN = { vassal_of = THIS }
+			PEN = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { vassal_of = THIS }
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = integrate_punjab
+			PEN = { all_core = { add_core = THIS } }
+			inherit = PEN
+		}
+		ai_will_do = { factor = 1 }
+	}
+	integrate_bengal = {
+		potential = {
+			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			NOT = { has_country_flag = integrate_bengal }
+		}
+		allow = {
+			BEN = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						province_id = 1345
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = integrate_bengal
+			BEN = { all_core = { add_core = THIS } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	integrate_punjab = {
+		potential = {
+			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			NOT = { has_country_flag = integrate_punjab }
+		}
+		allow = {
+			PEN = {
+				all_core = {
+					owned_by = THIS
+				}
+			}
+		}
+		effect = {
+			set_country_flag = integrate_punjab
+			PEN = { all_core = { add_core = THIS } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

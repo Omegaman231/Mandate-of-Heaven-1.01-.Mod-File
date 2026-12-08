@@ -1,4 +1,4 @@
-capital = 1286
+capital = 1283
 primary_culture = kannada
 culture = marathi
 religion = placeholder
