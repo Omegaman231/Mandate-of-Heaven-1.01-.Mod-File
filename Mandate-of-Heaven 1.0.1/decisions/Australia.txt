@@ -15,11 +15,26 @@ political_decisions = {
 		effect = {
 			set_global_flag = australia_claimed
 			country_event = 77710
-			ENG_2468 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM add_core = THIS }
-			ENG_2476 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM add_core = THIS }
-			ENG_2483 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM add_core = THIS }
-			ENG_2491 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM add_core = THIS }
-			ENG_2497 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM add_core = THIS }
+			ENG_2468 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM remove_core = CHI add_core = THIS }
+			ENG_2476 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM remove_core = CHI add_core = THIS }
+			ENG_2483 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM remove_core = CHI add_core = THIS }
+			ENG_2491 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM remove_core = CHI add_core = THIS }
+			ENG_2497 = { remove_core = MIN remove_core = NUS remove_core = JAP remove_core = TAM remove_core = CHI add_core = THIS }
+			ENG_2468 = { secede_province = SLD }
+			ENG_2476 = { secede_province = SDV }
+			ENG_2483 = { secede_province = SDQ }
+			ENG_2491 = { secede_province = SDS }
+			ENG_2497 = { secede_province = SDW }
+			SLD = { civilized = yes capital = 2468 }
+			SDV = { civilized = yes capital = 2476 }
+			SDQ = { civilized = yes capital = 2483 }
+			SDS = { civilized = yes capital = 2491 }
+			SDW = { civilized = yes capital = 2497 }
+			inherit = SLD
+			inherit = SDV
+			inherit = SDQ
+			inherit = SDS
+			inherit = SDW
 		}
 		ai_will_do = { factor = 1 }
 	}

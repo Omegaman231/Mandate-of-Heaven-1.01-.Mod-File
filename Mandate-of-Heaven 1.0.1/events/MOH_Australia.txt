@@ -13,3 +13,4 @@ country_event = {
 		set_country_flag = australia_is_ours
 	}
 }
+

@@ -1,779 +1,1074 @@
 2468 = {
-	bureaucrats = {
+	soldiers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 12600
+		size = 3916
 	}
-	clergymen = {
+	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 575
+		size = 3916
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 10750
+		size = 9790
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 22500
+		size = 392
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2741
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 783
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 149375
+		size = 174262
 	}
 }
 2469 = {
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 675
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 5250
-	}
 	soldiers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 3900
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 203325
-	}
-}
-2470 = {
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1125
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 2250
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 3000
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 189750
+		size = 4263
 	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 375
-	}
-}
-2471 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
+		size = 4263
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 10658
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 146250
-	}
-}
-2472 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 150
+		size = 426
 	}
 	clergymen = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 2984
 	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 2250
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 2400
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 191250
-	}
-}
-2473 = {
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1125
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 2250
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 3000
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 39750
-	}
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-}
-2474 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 26250
-	}
-}
-2475 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1125
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 2250
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 40500
-	}
-}
-2476 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 75
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 112
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 225
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 150
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 181050
-	}
-}
-2477 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 116250
-	}
-}
-2478 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 26250
-	}
-}
-2479 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 176250
-	}
-}
-2480 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 900
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 103500
-	}
-}
-2481 = {
-	aristocrats = {
-		culture = aboriginal
-		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 900
-	}
-	farmers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 13500
-	}
-}
-2482 = {
 	bureaucrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 13500
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1500
-	}
-	artisans = {
-		culture = aboriginal
-		religion = placeholder
-		size = 30000
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 6000
+		size = 853
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 101625
+		size = 189703
+	}
+}
+2470 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3930
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3930
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 9825
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 393
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2751
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 786
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 174885
+	}
+}
+2471 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3008
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3008
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 7519
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 301
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2105
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 602
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 133832
+	}
+}
+2472 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3936
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3936
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 9840
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 394
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2755
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 787
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 175152
+	}
+}
+2473 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 930
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 930
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2325
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 93
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 651
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 186
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 41385
+	}
+}
+2474 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 608
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 608
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 1519
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 61
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 425
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 122
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 27032
+	}
+}
+2475 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 922
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 922
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2306
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 92
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 646
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 184
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 41053
+	}
+}
+2476 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3632
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3632
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 9081
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 363
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2543
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 726
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 161635
+	}
+}
+2477 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2408
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2408
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 6019
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 241
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 1685
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 482
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 107132
+	}
+}
+2478 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 608
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 608
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 1519
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 61
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 425
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 122
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 27032
+	}
+}
+2479 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3608
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3608
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 9019
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 361
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2525
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 722
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 160532
+	}
+}
+2480 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2114
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2114
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 5284
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 211
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 1479
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 423
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 94050
+	}
+}
+2481 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 784
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 31
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 63
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 13950
+	}
+}
+2482 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3052
+	}
+	aristocrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3052
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 7631
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 305
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2137
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 610
+	}
+	farmers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 135838
 	}
 }
 2483 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3930
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1125
+		size = 3930
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 2250
+		size = 9825
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 3000
+		size = 393
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2751
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 786
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 189750
+		size = 174885
 	}
 }
 2484 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2408
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
+		size = 2408
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 6019
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 241
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 1685
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 482
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 116250
+		size = 107132
 	}
 }
 2485 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 314
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 784
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 31
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 63
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 13500
+		size = 13950
 	}
 }
 2486 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3008
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
+		size = 3008
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 7519
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 301
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2105
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 602
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 146250
+		size = 133832
 	}
 }
 2487 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3608
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
+		size = 3608
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 9019
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 361
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2525
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 722
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 176250
+		size = 160532
 	}
 }
 2488 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 772
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 375
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 750
+		size = 772
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1875
+		size = 1931
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 77
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 541
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 154
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 34125
+		size = 34378
 	}
 }
 2489 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 314
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 784
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 31
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 63
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 13500
+		size = 13950
 	}
 }
 2490 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 314
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 784
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 31
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 63
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 13500
+		size = 13950
 	}
 }
 2491 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2722
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 1125
+		size = 2722
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 2250
+		size = 6806
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1500
+		size = 272
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 1906
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 544
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 130500
+		size = 121153
 	}
 }
 2492 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 314
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 784
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 31
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 63
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 13500
+		size = 13950
 	}
 }
 2493 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2114
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 2114
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 5284
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 211
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 1479
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 423
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 103500
+		size = 94050
 	}
 }
 2494 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 3314
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 3314
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 8284
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 331
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 2319
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 663
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 163500
+		size = 147450
 	}
 }
 2495 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 314
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 784
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 31
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 63
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 13500
+		size = 13950
 	}
 }
 2496 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 314
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 314
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 750
+		size = 784
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 31
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 63
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 13500
+		size = 13950
 	}
 }
 2497 = {
@@ -1139,22 +1434,22 @@
 	soldiers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 712
+		size = 1529
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 79
+		size = 170
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 97068
+		size = 96251
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 10785
+		size = 10694
 	}
 }
 2505 = {
@@ -1262,47 +1557,77 @@
 	}
 }
 2507 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 219
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
+		size = 219
+	}
+	artisans = {
+		culture = aboriginal
+		religion = placeholder
+		size = 548
+	}
+	officers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 22
 	}
 	clergymen = {
 		culture = aboriginal
 		religion = placeholder
-		size = 225
+		size = 153
 	}
-	artisans = {
+	bureaucrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 525
-	}
-	soldiers = {
-		culture = aboriginal
-		religion = placeholder
-		size = 600
+		size = 44
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 9450
+		size = 9745
 	}
 }
 2508 = {
-	artisans = {
-		culture = polynesian
-		religion = placeholder
-		size = 150
-	}
 	soldiers = {
 		culture = polynesian
 		religion = placeholder
-		size = 120
+		size = 76
+	}
+	aristocrats = {
+		culture = polynesian
+		religion = placeholder
+		size = 76
+	}
+	artisans = {
+		culture = polynesian
+		religion = placeholder
+		size = 190
+	}
+	officers = {
+		culture = polynesian
+		religion = placeholder
+		size = 8
+	}
+	clergymen = {
+		culture = polynesian
+		religion = placeholder
+		size = 53
+	}
+	bureaucrats = {
+		culture = polynesian
+		religion = placeholder
+		size = 15
 	}
 	farmers = {
 		culture = polynesian
 		religion = placeholder
-		size = 3525
+		size = 3377
 	}
 }
 2601 = {
@@ -1412,56 +1737,76 @@
 	}
 }
 2604 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 464
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 225
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 375
+		size = 464
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 1125
+		size = 1159
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 900
+		size = 46
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 324
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 93
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 20550
+		size = 20625
 	}
 }
 2605 = {
+	soldiers = {
+		culture = aboriginal
+		religion = placeholder
+		size = 249
+	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 150
-	}
-	clergymen = {
-		culture = aboriginal
-		religion = placeholder
-		size = 225
+		size = 249
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 600
+		size = 622
 	}
-	soldiers = {
+	officers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 600
+		size = 25
+	}
+	clergymen = {
+		culture = aboriginal
+		religion = placeholder
+		size = 174
+	}
+	bureaucrats = {
+		culture = aboriginal
+		religion = placeholder
+		size = 50
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 10875
+		size = 11081
 	}
 }

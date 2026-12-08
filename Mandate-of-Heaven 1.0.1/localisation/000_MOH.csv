@@ -1291,3 +1291,18 @@ moh_beijing_falls_desc;Horsemen from the steppe ride through the gates of Beijin
 moh_beijing_falls_opt;The capital has fallen;;;;;;;;;;;;;x
 man_integrate_mongolia_title;Integrate Mongolia;;;;;;;;;;;;;x
 man_integrate_mongolia_desc;From the Urals to the Amur, the north answers to us. The Mongol khans will now rule beneath our banner.;;;;;;;;;;;;;x
+SLD;Southern Land;;;;;;;;;;;;;x
+SLD_ADJ;Southern;;;;;;;;;;;;;x
+SLD_exclusive;Southern Land Council;;;;;;;;;;;;;x
+SDV;Southern Victoria;;;;;;;;;;;;;x
+SDV_ADJ;Victorian;;;;;;;;;;;;;x
+SDV_exclusive;Southern Victoria Council;;;;;;;;;;;;;x
+SDQ;Southern Queensland;;;;;;;;;;;;;x
+SDQ_ADJ;Queenslander;;;;;;;;;;;;;x
+SDQ_exclusive;Southern Queensland Council;;;;;;;;;;;;;x
+SDS;Southern Adelaide;;;;;;;;;;;;;x
+SDS_ADJ;Adelaidean;;;;;;;;;;;;;x
+SDS_exclusive;Southern Adelaide Council;;;;;;;;;;;;;x
+SDW;Southern Swan;;;;;;;;;;;;;x
+SDW_ADJ;Swan;;;;;;;;;;;;;x
+SDW_exclusive;Southern Swan Council;;;;;;;;;;;;;x
