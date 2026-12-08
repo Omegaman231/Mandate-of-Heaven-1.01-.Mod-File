@@ -1075,52 +1075,52 @@
 	clergymen = {
 		culture = aboriginal
 		religion = placeholder
-		size = 2362
+		size = 3149
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 1575
+		size = 788
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 7311
+		size = 9747
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 4872
+		size = 2436
 	}
 	soldiers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 2700
+		size = 3600
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 1800
+		size = 900
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 121779
+		size = 162372
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 81186
+		size = 40593
 	}
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 843
+		size = 1122
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 558
+		size = 279
 	}
 }
 2498 = {
@@ -1167,12 +1167,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 29325
+		size = 30954
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 3258
+		size = 1629
 	}
 }
 2499 = {
@@ -1219,12 +1219,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 18994
+		size = 20049
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 2110
+		size = 1055
 	}
 }
 2500 = {
@@ -1266,12 +1266,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 9768
+		size = 10311
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 1086
+		size = 543
 	}
 }
 2501 = {
@@ -1318,12 +1318,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 18994
+		size = 20049
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 2110
+		size = 1055
 	}
 }
 2502 = {
@@ -1355,12 +1355,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 4884
+		size = 5155
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 542
+		size = 271
 	}
 }
 2503 = {
@@ -1397,12 +1397,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 6838
+		size = 7218
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 760
+		size = 380
 	}
 }
 2504 = {
@@ -1444,64 +1444,64 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 96251
+		size = 101598
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 10694
+		size = 5347
 	}
 }
 2505 = {
 	aristocrats = {
 		culture = aboriginal
 		religion = placeholder
-		size = 843
+		size = 1122
 	}
 	aristocrats = {
 		culture = yue
 		religion = placeholder
-		size = 558
+		size = 279
 	}
 	clergymen = {
 		culture = aboriginal
 		religion = placeholder
-		size = 2106
+		size = 2808
 	}
 	clergymen = {
 		culture = yue
 		religion = placeholder
-		size = 1404
+		size = 702
 	}
 	artisans = {
 		culture = aboriginal
 		religion = placeholder
-		size = 4569
+		size = 6091
 	}
 	artisans = {
 		culture = yue
 		religion = placeholder
-		size = 3045
+		size = 1523
 	}
 	soldiers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 2250
+		size = 3000
 	}
 	soldiers = {
 		culture = yue
 		religion = placeholder
-		size = 1500
+		size = 750
 	}
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 48867
+		size = 65155
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 32577
+		size = 16289
 	}
 }
 2506 = {
@@ -1548,12 +1548,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 18994
+		size = 20049
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 2110
+		size = 1055
 	}
 }
 2507 = {
@@ -1659,12 +1659,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 4890
+		size = 5161
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 543
+		size = 272
 	}
 }
 2602 = {
@@ -1696,12 +1696,12 @@
 	farmers = {
 		culture = aboriginal
 		religion = placeholder
-		size = 4887
+		size = 5158
 	}
 	farmers = {
 		culture = yue
 		religion = placeholder
-		size = 543
+		size = 272
 	}
 }
 2603 = {
