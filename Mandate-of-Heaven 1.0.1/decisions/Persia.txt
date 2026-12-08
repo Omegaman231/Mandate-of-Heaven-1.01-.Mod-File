@@ -54,4 +54,25 @@ political_decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	resettlement_of_palmyrans = {
+		potential = {
+			tag = PER
+			year = 1840
+			NOT = { has_global_flag = palmyra_returned_home }
+			NOT = { has_country_flag = resettled_palmyrans }
+		}
+		allow = {
+			year = 1855
+			owns = 907
+			AFG_1214 = { owned_by = THIS }
+			AFG_1217 = { owned_by = THIS }
+		}
+		effect = {
+			set_country_flag = resettled_palmyrans
+			907 = { any_pop = { reduce_pop = 0.1 } }
+			AFG_1214 = { any_pop = { reduce_pop = 1.25 } }
+			AFG_1217 = { any_pop = { reduce_pop = 1.25 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
 }

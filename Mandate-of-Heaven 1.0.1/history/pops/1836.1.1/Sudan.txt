@@ -5,7 +5,7 @@
 		size = 871
 	}
 	aristocrats = {
-		culture = marathi
+		culture = arab
 		religion = placeholder
 		size = 191
 	}
@@ -20,7 +20,7 @@
 		size = 244
 	}
 	officers = {
-		culture = marathi
+		culture = arab
 		religion = placeholder
 		size = 53
 	}
@@ -30,7 +30,7 @@
 		size = 541
 	}
 	clergymen = {
-		culture = marathi
+		culture = arab
 		religion = placeholder
 		size = 118
 	}
@@ -40,7 +40,7 @@
 		size = 4215
 	}
 	artisans = {
-		culture = marathi
+		culture = arab
 		religion = placeholder
 		size = 970
 	}
@@ -50,7 +50,7 @@
 		size = 5967
 	}
 	soldiers = {
-		culture = marathi
+		culture = arab
 		religion = placeholder
 		size = 414
 	}
@@ -60,14 +60,14 @@
 		size = 61963
 	}
 	farmers = {
-		culture = marathi
+		culture = arab
 		religion = placeholder
 		size = 15532
 	}
 }
 1828 = {
 	aristocrats = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 353
 	}
@@ -77,7 +77,7 @@
 		size = 77
 	}
 	clergymen = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 211
 	}
@@ -87,7 +87,7 @@
 		size = 46
 	}
 	artisans = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 1727
 	}
@@ -97,7 +97,7 @@
 		size = 378
 	}
 	soldiers = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 1037
 	}
@@ -107,7 +107,7 @@
 		size = 227
 	}
 	farmers = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 28825
 	}
@@ -176,7 +176,7 @@
 		size = 659
 	}
 	aristocrats = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 144
 	}
@@ -186,7 +186,7 @@
 		size = 352
 	}
 	clergymen = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 77
 	}
@@ -196,7 +196,7 @@
 		size = 2642
 	}
 	artisans = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 579
 	}
@@ -206,7 +206,7 @@
 		size = 1154
 	}
 	soldiers = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 253
 	}
@@ -216,61 +216,61 @@
 		size = 33048
 	}
 	farmers = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 7254
 	}
 }
 1831 = {
 	aristocrats = {
-		culture = kannada
+		culture = nubian
 		religion = placeholder
-		size = 470
+		size = 344
 	}
 	aristocrats = {
-		culture = nubian
+		culture = ethiopian
 		religion = placeholder
-		size = 103
-	}
-	clergymen = {
-		culture = kannada
-		religion = placeholder
-		size = 259
+		size = 229
 	}
 	clergymen = {
 		culture = nubian
 		religion = placeholder
-		size = 56
+		size = 189
+	}
+	clergymen = {
+		culture = ethiopian
+		religion = placeholder
+		size = 126
 	}
 	artisans = {
-		culture = kannada
+		culture = nubian
 		religion = placeholder
-		size = 1917
+		size = 1402
 	}
 	artisans = {
-		culture = nubian
+		culture = ethiopian
 		religion = placeholder
-		size = 420
-	}
-	soldiers = {
-		culture = kannada
-		religion = placeholder
-		size = 1894
+		size = 935
 	}
 	soldiers = {
 		culture = nubian
 		religion = placeholder
-		size = 416
+		size = 1386
 	}
-	farmers = {
-		culture = kannada
+	soldiers = {
+		culture = ethiopian
 		religion = placeholder
-		size = 26489
+		size = 924
 	}
 	farmers = {
 		culture = nubian
 		religion = placeholder
-		size = 5815
+		size = 19382
+	}
+	farmers = {
+		culture = ethiopian
+		religion = placeholder
+		size = 12922
 	}
 }
 1832 = {
@@ -371,69 +371,74 @@
 }
 1835 = {
 	aristocrats = {
-		culture = gujarati
+		culture = arab
 		religion = placeholder
-		size = 296
+		size = 216
 	}
 	aristocrats = {
-		culture = arab
+		culture = nubian
 		religion = placeholder
-		size = 64
+		size = 144
 	}
 	officers = {
-		culture = gujarati
+		culture = arab
 		religion = placeholder
-		size = 37
+		size = 22
+	}
+	officers = {
+		culture = nubian
+		religion = placeholder
+		size = 15
 	}
 	clergymen = {
-		culture = gujarati
+		culture = arab
 		religion = placeholder
-		size = 210
+		size = 154
 	}
 	clergymen = {
-		culture = arab
+		culture = nubian
 		religion = placeholder
-		size = 46
-	}
-	artisans = {
-		culture = gujarati
-		religion = placeholder
-		size = 1264
+		size = 102
 	}
 	artisans = {
 		culture = arab
 		religion = placeholder
-		size = 277
+		size = 925
+	}
+	artisans = {
+		culture = nubian
+		religion = placeholder
+		size = 616
 	}
 	soldiers = {
-		culture = gujarati
+		culture = arab
 		religion = placeholder
-		size = 1273
+		size = 931
 	}
 	soldiers = {
-		culture = arab
+		culture = nubian
 		religion = placeholder
-		size = 278
-	}
-	farmers = {
-		culture = gujarati
-		religion = placeholder
-		size = 16596
+		size = 620
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 3643
+		size = 12143
 	}
-	craftsmen = {
-		culture = gujarati
+	farmers = {
+		culture = nubian
 		religion = placeholder
-		size = 1163
+		size = 8096
 	}
 	craftsmen = {
 		culture = arab
 		religion = placeholder
-		size = 255
+		size = 851
+	}
+	craftsmen = {
+		culture = nubian
+		religion = placeholder
+		size = 567
 	}
 }
 1836 = {
@@ -443,7 +448,7 @@
 		size = 446
 	}
 	aristocrats = {
-		culture = gujarati
+		culture = nubian
 		religion = placeholder
 		size = 98
 	}
@@ -453,7 +458,7 @@
 		size = 282
 	}
 	clergymen = {
-		culture = gujarati
+		culture = nubian
 		religion = placeholder
 		size = 61
 	}
@@ -463,7 +468,7 @@
 		size = 1741
 	}
 	artisans = {
-		culture = gujarati
+		culture = nubian
 		religion = placeholder
 		size = 382
 	}
@@ -473,7 +478,7 @@
 		size = 1579
 	}
 	soldiers = {
-		culture = gujarati
+		culture = nubian
 		religion = placeholder
 		size = 342
 	}
@@ -483,7 +488,7 @@
 		size = 20321
 	}
 	farmers = {
-		culture = gujarati
+		culture = nubian
 		religion = placeholder
 		size = 4461
 	}
@@ -493,71 +498,71 @@
 		size = 1440
 	}
 	craftsmen = {
-		culture = gujarati
+		culture = nubian
 		religion = placeholder
 		size = 316
 	}
 }
 1837 = {
 	aristocrats = {
-		culture = marathi
+		culture = nubian
 		religion = placeholder
-		size = 154
+		size = 113
 	}
 	aristocrats = {
-		culture = nubian
+		culture = arab
 		religion = placeholder
-		size = 34
-	}
-	clergymen = {
-		culture = marathi
-		religion = placeholder
-		size = 140
+		size = 75
 	}
 	clergymen = {
 		culture = nubian
 		religion = placeholder
-		size = 30
+		size = 102
+	}
+	clergymen = {
+		culture = arab
+		religion = placeholder
+		size = 68
 	}
 	artisans = {
-		culture = marathi
+		culture = nubian
 		religion = placeholder
-		size = 668
+		size = 489
 	}
 	artisans = {
-		culture = nubian
+		culture = arab
 		religion = placeholder
-		size = 147
-	}
-	soldiers = {
-		culture = marathi
-		religion = placeholder
-		size = 608
+		size = 326
 	}
 	soldiers = {
 		culture = nubian
 		religion = placeholder
-		size = 131
+		size = 443
 	}
-	farmers = {
-		culture = marathi
+	soldiers = {
+		culture = arab
 		religion = placeholder
-		size = 7805
+		size = 296
 	}
 	farmers = {
 		culture = nubian
 		religion = placeholder
-		size = 1712
+		size = 5710
 	}
-	craftsmen = {
-		culture = marathi
+	farmers = {
+		culture = arab
 		religion = placeholder
-		size = 554
+		size = 3807
 	}
 	craftsmen = {
 		culture = nubian
 		religion = placeholder
-		size = 122
+		size = 406
+	}
+	craftsmen = {
+		culture = arab
+		religion = placeholder
+		size = 270
 	}
 }
 1838 = {
@@ -567,7 +572,7 @@
 		size = 471
 	}
 	aristocrats = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 103
 	}
@@ -582,7 +587,7 @@
 		size = 94
 	}
 	officers = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 20
 	}
@@ -592,7 +597,7 @@
 		size = 235
 	}
 	clergymen = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 51
 	}
@@ -602,7 +607,7 @@
 		size = 1746
 	}
 	artisans = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 428
 	}
@@ -612,7 +617,7 @@
 		size = 3155
 	}
 	soldiers = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 31
 	}
@@ -622,7 +627,7 @@
 		size = 30533
 	}
 	farmers = {
-		culture = kannada
+		culture = arab
 		religion = placeholder
 		size = 8632
 	}
@@ -686,7 +691,7 @@
 		size = 588
 	}
 	aristocrats = {
-		culture = kannada
+		culture = ethiopian
 		religion = placeholder
 		size = 129
 	}
@@ -696,7 +701,7 @@
 		size = 305
 	}
 	clergymen = {
-		culture = kannada
+		culture = ethiopian
 		religion = placeholder
 		size = 67
 	}
@@ -706,7 +711,7 @@
 		size = 2332
 	}
 	artisans = {
-		culture = kannada
+		culture = ethiopian
 		religion = placeholder
 		size = 511
 	}
@@ -716,7 +721,7 @@
 		size = 2730
 	}
 	soldiers = {
-		culture = kannada
+		culture = ethiopian
 		religion = placeholder
 		size = 600
 	}
@@ -726,7 +731,7 @@
 		size = 38780
 	}
 	farmers = {
-		culture = kannada
+		culture = ethiopian
 		religion = placeholder
 		size = 8513
 	}

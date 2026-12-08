@@ -1,0 +1,254 @@
+political_decisions = {
+	mon_raid_paris = {
+		potential = {
+			tag = MON
+			controls = 425
+			NOT = { owns = 425 }
+			NOT = { has_country_flag = mon_raid_paris }
+		}
+		allow = {
+			controls = 425
+		}
+		effect = {
+			set_country_flag = mon_raid_paris
+			treasury = 300000
+			425 = { owner = { country_event = 96100 } }
+			425 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_rome = {
+		potential = {
+			tag = MON
+			controls = 749
+			NOT = { owns = 749 }
+			NOT = { has_country_flag = mon_raid_rome }
+		}
+		allow = {
+			controls = 749
+		}
+		effect = {
+			set_country_flag = mon_raid_rome
+			treasury = 300000
+			749 = { owner = { country_event = 96100 } }
+			749 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_constantinople = {
+		potential = {
+			tag = MON
+			controls = 860
+			NOT = { owns = 860 }
+			NOT = { has_country_flag = mon_raid_constantinople }
+		}
+		allow = {
+			controls = 860
+		}
+		effect = {
+			set_country_flag = mon_raid_constantinople
+			treasury = 300000
+			860 = { owner = { country_event = 96100 } }
+			860 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_memphis = {
+		potential = {
+			tag = MON
+			controls = 1745
+			NOT = { owns = 1745 }
+			NOT = { has_country_flag = mon_raid_memphis }
+		}
+		allow = {
+			controls = 1745
+		}
+		effect = {
+			set_country_flag = mon_raid_memphis
+			treasury = 300000
+			1745 = { owner = { country_event = 96100 } }
+			1745 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_ctesiphon = {
+		potential = {
+			tag = MON
+			controls = 926
+			NOT = { owns = 926 }
+			NOT = { has_country_flag = mon_raid_ctesiphon }
+		}
+		allow = {
+			controls = 926
+		}
+		effect = {
+			set_country_flag = mon_raid_ctesiphon
+			treasury = 300000
+			926 = { owner = { country_event = 96100 } }
+			926 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_delhi = {
+		potential = {
+			tag = MON
+			controls = 1236
+			NOT = { owns = 1236 }
+			NOT = { has_country_flag = mon_raid_delhi }
+		}
+		allow = {
+			controls = 1236
+		}
+		effect = {
+			set_country_flag = mon_raid_delhi
+			treasury = 300000
+			1236 = { owner = { country_event = 96100 } }
+			1236 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_beijing = {
+		potential = {
+			tag = MON
+			controls = 1612
+			NOT = { owns = 1612 }
+			NOT = { has_country_flag = mon_raid_beijing }
+		}
+		allow = {
+			controls = 1612
+		}
+		effect = {
+			set_country_flag = mon_raid_beijing
+			treasury = 300000
+			1612 = { owner = { country_event = 96100 } }
+			1612 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_nanjing = {
+		potential = {
+			tag = MON
+			controls = 2221
+			NOT = { owns = 2221 }
+			NOT = { has_country_flag = mon_raid_nanjing }
+		}
+		allow = {
+			controls = 2221
+		}
+		effect = {
+			set_country_flag = mon_raid_nanjing
+			treasury = 300000
+			2221 = { owner = { country_event = 96100 } }
+			2221 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_seoul = {
+		potential = {
+			tag = MON
+			controls = 1624
+			NOT = { owns = 1624 }
+			NOT = { has_country_flag = mon_raid_seoul }
+		}
+		allow = {
+			controls = 1624
+		}
+		effect = {
+			set_country_flag = mon_raid_seoul
+			treasury = 300000
+			1624 = { owner = { country_event = 96100 } }
+			1624 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_kyoto = {
+		potential = {
+			tag = MON
+			controls = 1657
+			NOT = { owns = 1657 }
+			NOT = { has_country_flag = mon_raid_kyoto }
+		}
+		allow = {
+			controls = 1657
+		}
+		effect = {
+			set_country_flag = mon_raid_kyoto
+			treasury = 300000
+			1657 = { owner = { country_event = 96100 } }
+			1657 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_bangkok = {
+		potential = {
+			tag = MON
+			controls = 1346
+			NOT = { owns = 1346 }
+			NOT = { has_country_flag = mon_raid_bangkok }
+		}
+		allow = {
+			controls = 1346
+		}
+		effect = {
+			set_country_flag = mon_raid_bangkok
+			treasury = 300000
+			1346 = { owner = { country_event = 96100 } }
+			1346 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_palembang = {
+		potential = {
+			tag = MON
+			controls = 1399
+			NOT = { owns = 1399 }
+			NOT = { has_country_flag = mon_raid_palembang }
+		}
+		allow = {
+			controls = 1399
+		}
+		effect = {
+			set_country_flag = mon_raid_palembang
+			treasury = 300000
+			1399 = { owner = { country_event = 96100 } }
+			1399 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_tanjore = {
+		potential = {
+			tag = MON
+			controls = 1309
+			NOT = { owns = 1309 }
+			NOT = { has_country_flag = mon_raid_tanjore }
+		}
+		allow = {
+			controls = 1309
+		}
+		effect = {
+			set_country_flag = mon_raid_tanjore
+			treasury = 300000
+			1309 = { owner = { country_event = 96100 } }
+			1309 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	mon_raid_hyderabad = {
+		potential = {
+			tag = MON
+			controls = 1283
+			NOT = { owns = 1283 }
+			NOT = { has_country_flag = mon_raid_hyderabad }
+		}
+		allow = {
+			controls = 1283
+		}
+		effect = {
+			set_country_flag = mon_raid_hyderabad
+			treasury = 300000
+			1283 = { owner = { country_event = 96100 } }
+			1283 = { any_pop = { reduce_pop = 0.65 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

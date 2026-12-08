@@ -10,6 +10,7 @@ political_decisions = {
 		}
 		effect = {
 			set_country_flag = retook_palmyra
+			set_global_flag = palmyra_returned_home
 			capital = 907
 			add_accepted_culture = arab
 			TUR_902 = { add_core = PAL }

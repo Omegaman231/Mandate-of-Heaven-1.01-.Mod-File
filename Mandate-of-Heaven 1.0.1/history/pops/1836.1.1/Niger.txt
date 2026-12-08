@@ -302,47 +302,52 @@
 }
 1814 = {
 	aristocrats = {
-		culture = berber
+		culture = kanuri
 		religion = placeholder
 		size = 164
 	}
 	aristocrats = {
-		culture = kanuri
+		culture = berber
 		religion = placeholder
 		size = 36
 	}
 	clergymen = {
+		culture = kanuri
+		religion = placeholder
+		size = 67
+	}
+	clergymen = {
 		culture = berber
 		religion = placeholder
-		size = 82
+		size = 15
 	}
 	artisans = {
-		culture = berber
+		culture = kanuri
 		religion = placeholder
 		size = 451
 	}
 	artisans = {
-		culture = kanuri
+		culture = berber
 		religion = placeholder
 		size = 99
 	}
 	soldiers = {
-		culture = berber
+		culture = kanuri
 		religion = placeholder
 		size = 102
 	}
 	soldiers = {
-		culture = kanuri
+		culture = berber
 		religion = placeholder
 		size = 22
 	}
 	farmers = {
-		culture = berber
+		culture = kanuri
 		religion = placeholder
 		size = 8220
 	}
 	farmers = {
-		culture = kanuri
+		culture = berber
 		religion = placeholder
 		size = 1804
 	}

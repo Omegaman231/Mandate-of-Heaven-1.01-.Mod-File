@@ -1,0 +1,15 @@
+# Notice to the host nation whenever Mongolia takes a raid decision
+country_event = {
+	id = 96100
+	title = "mongol_sack_title"
+	desc = "mongol_sack_desc"
+	picture = "Revolution"
+	major = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = "mongol_sack_opt"
+		war_exhaustion = 5
+	}
+}

@@ -22,6 +22,10 @@ country_event = {
 		name = "moh_beijing_falls_opt"
 		set_country_flag = beijing_has_fallen
 		war_exhaustion = 10
+		upper_house = {
+			ideology = reactionary
+			value = 0.3
+		}
 		any_owned = {
 			any_pop = {
 				limit = { culture = ne_chinese }
