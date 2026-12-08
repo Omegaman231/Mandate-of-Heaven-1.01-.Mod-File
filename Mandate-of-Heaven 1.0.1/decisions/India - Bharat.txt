@@ -15,6 +15,13 @@ political_decisions = {
 			owns = 1227
 		}
 		effect = {
+			any_country = {
+				limit = {
+					OR = { tag = ORI tag = RAJ tag = GUJ }
+					OR = { in_sphere = THIS vassal_of = THIS }
+				}
+				annex_to = THIS
+			}
 			all_core = { add_core = BHA remove_core = THIS }
 			change_tag = BHA
 			prestige = 50

@@ -1,7 +1,7 @@
 political_decisions = {
 	impress_bengal = {
 		potential = {
-			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = BHA }
 			exists = BEN
 			NOT = { has_country_flag = integrate_bengal }
 		}
@@ -27,7 +27,7 @@ political_decisions = {
 	}
 	impress_punjab = {
 		potential = {
-			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = BHA }
 			exists = PEN
 			NOT = { has_country_flag = integrate_punjab }
 		}
@@ -54,6 +54,7 @@ political_decisions = {
 	integrate_bengal = {
 		potential = {
 			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			NOT = { exists = BEN }
 			NOT = { has_country_flag = integrate_bengal }
 		}
 		allow = {
@@ -75,12 +76,18 @@ political_decisions = {
 	integrate_punjab = {
 		potential = {
 			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
+			NOT = { exists = PEN }
 			NOT = { has_country_flag = integrate_punjab }
 		}
 		allow = {
 			PEN = {
 				all_core = {
-					owned_by = THIS
+					OR = {
+						owned_by = THIS
+						province_id = 1237
+						province_id = 1267
+						province_id = 1265
+					}
 				}
 			}
 		}
