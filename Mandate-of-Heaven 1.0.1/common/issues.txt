@@ -204,7 +204,7 @@ party_issues = {
 		}
 		anti_military = {
 			max_military_spending = 0.75
-			supply_consumption = -0.05
+			supply_consumption = -0.20
 			war_exhaustion_effect = 1.0
 			cb_generation_speed_modifier = -0.2
 			mobilization_impact = 2
