@@ -1225,6 +1225,8 @@ nus_claim_south_land_desc;Australia and New Zealand belong to Nusantara.;;;;;;;;
 PROV2526;Palmyra Atoll;;;;;;;;;;;;;x
 tib_turkic_brothers_title;The Turkic Peoples;;;;;;;;;;;;;x
 tib_turkic_brothers_desc;The Turkic peoples of our western frontier take their place in the realm.;;;;;;;;;;;;;x
+tib_pan_buddhism_title;Pan-Buddhism;;;;;;;;;;;;;x
+tib_pan_buddhism_desc;The Buddhist peoples of Burma share our faith. Let them share our realm.;;;;;;;;;;;;;x
 central_indian;Central Indian;;;;;;;;;;;;;x
 tamil_melaindan;Tamil-Melaindan;;;;;;;;;;;;;x
 rantaunesian;Rantaunesian;;;;;;;;;;;;;x
@@ -1310,3 +1312,11 @@ SDS_exclusive;Southern Adelaide Council;;;;;;;;;;;;;x
 SDW;Southern Swan;;;;;;;;;;;;;x
 SDW_ADJ;Swan;;;;;;;;;;;;;x
 SDW_exclusive;Southern Swan Council;;;;;;;;;;;;;x
+PROV3349;Lijiang;;;;;;;;;;;;;x
+PROV3350;Ningyuan;;;;;;;;;;;;;x
+PROV3351;Mengzi;;;;;;;;;;;;;x
+PROV1632;Busan;;;;;;;;;;;;;x
+PROV2587;Murmansk;;;;;;;;;;;;;x
+RUS_2587;Murmansk;;;;;;;;;;;;;x
+pax_mongolica;Pax Mongolica;;;;;;;;;;;;;x
+pax_mongolica_desc;Swift columns on the march, in the tradition of the great khans.;;;;;;;;;;;;;x

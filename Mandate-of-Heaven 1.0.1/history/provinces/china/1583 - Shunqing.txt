@@ -2,4 +2,4 @@ owner = QIN
 controller = QIN
 add_core = QIN
 trade_goods = tea
-life_rating = 32
+life_rating = 33

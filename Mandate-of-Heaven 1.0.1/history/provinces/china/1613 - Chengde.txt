@@ -3,4 +3,4 @@ controller = ZHA
 add_core = MON
 add_core = ZHA
 trade_goods = iron
-life_rating = 32
+life_rating = 33

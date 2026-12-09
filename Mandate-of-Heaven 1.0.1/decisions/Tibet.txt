@@ -12,6 +12,19 @@ political_decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	tib_pan_buddhism = {
+		potential = {
+			tag = TIB
+			NOT = { accepted_culture = burman }
+		}
+		allow = {
+			year = 1875
+		}
+		effect = {
+			add_accepted_culture = burman
+		}
+		ai_will_do = { factor = 1 }
+	}
 	chinese_borderlands = {
 		potential = {
 			NOT = { has_country_flag = chinese_borderlands }

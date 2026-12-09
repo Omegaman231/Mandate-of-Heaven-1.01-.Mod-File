@@ -1985,6 +1985,35 @@ combat_loss_evaluation_schemata = {
 	}
 }
 
+pax_mongolica = {
+	limit = { military_statistics = 1 }
+	chance = {
+		base = 0
+		modifier = {
+			factor = 10
+			tag = MON
+		}
+		modifier = {
+			factor = 10
+			tag = MAN
+		}
+	}
+	effect = {
+		infantry = {
+			maximum_speed = 1
+		}
+		infantry_offensive = {
+			maximum_speed = 1
+		}
+		infantry_defensive = {
+			maximum_speed = 1
+		}
+		engineer = {
+			maximum_speed = 1
+		}
+	}
+}
+
 #military_logistics
 pre_planned_depot_systems = {
 	limit = { military_logistics = 1 }

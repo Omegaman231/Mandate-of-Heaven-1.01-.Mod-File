@@ -6025,52 +6025,52 @@
 	aristocrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 3087
+		size = 1698
 	}
 	aristocrats = {
 		culture = south_chinese
 		religion = placeholder
-		size = 677
+		size = 372
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 1555
+		size = 855
 	}
 	clergymen = {
 		culture = south_chinese
 		religion = placeholder
-		size = 341
+		size = 188
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 12437
+		size = 6840
 	}
 	artisans = {
 		culture = south_chinese
 		religion = placeholder
-		size = 2730
+		size = 1502
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 1555
+		size = 855
 	}
 	soldiers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 341
+		size = 188
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 136835
+		size = 75259
 	}
 	farmers = {
 		culture = south_chinese
 		religion = placeholder
-		size = 30036
+		size = 16520
 	}
 }
 1601 = {
@@ -6159,124 +6159,124 @@
 	aristocrats = {
 		culture = burman
 		religion = placeholder
-		size = 1488
+		size = 1116
 	}
 	aristocrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 326
+		size = 244
 	}
 	clergymen = {
 		culture = burman
 		religion = placeholder
-		size = 762
+		size = 572
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 167
+		size = 125
 	}
 	artisans = {
 		culture = burman
 		religion = placeholder
-		size = 5983
+		size = 4487
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 1312
+		size = 984
 	}
 	soldiers = {
 		culture = burman
 		religion = placeholder
-		size = 750
+		size = 562
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 164
+		size = 123
 	}
 	farmers = {
 		culture = burman
 		religion = placeholder
-		size = 63547
+		size = 47660
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 13950
+		size = 10462
 	}
 	craftsmen = {
 		culture = burman
 		religion = placeholder
-		size = 2252
+		size = 1689
 	}
 	craftsmen = {
 		culture = tibetan
 		religion = placeholder
-		size = 494
+		size = 370
 	}
 }
 1603 = {
 	aristocrats = {
 		culture = burman
 		religion = placeholder
-		size = 1697
+		size = 849
 	}
 	aristocrats = {
 		culture = siamese
 		religion = placeholder
-		size = 372
+		size = 186
 	}
 	clergymen = {
 		culture = burman
 		religion = placeholder
-		size = 885
+		size = 443
 	}
 	clergymen = {
 		culture = siamese
 		religion = placeholder
-		size = 194
+		size = 97
 	}
 	artisans = {
 		culture = burman
 		religion = placeholder
-		size = 6986
+		size = 3493
 	}
 	artisans = {
 		culture = siamese
 		religion = placeholder
-		size = 1533
+		size = 767
 	}
 	soldiers = {
 		culture = burman
 		religion = placeholder
-		size = 885
+		size = 443
 	}
 	soldiers = {
 		culture = siamese
 		religion = placeholder
-		size = 194
+		size = 97
 	}
 	farmers = {
 		culture = burman
 		religion = placeholder
-		size = 74256
+		size = 37128
 	}
 	farmers = {
 		culture = siamese
 		religion = placeholder
-		size = 16300
+		size = 8150
 	}
 	craftsmen = {
 		culture = burman
 		religion = placeholder
-		size = 2631
+		size = 1315
 	}
 	craftsmen = {
 		culture = siamese
 		religion = placeholder
-		size = 577
+		size = 289
 	}
 }
 1604 = {
@@ -7280,5 +7280,181 @@
 		culture = nw_chinese
 		religion = placeholder
 		size = 49018
+	}
+}
+3349 = {
+	aristocrats = {
+		culture = burman
+		religion = placeholder
+		size = 372
+	}
+	aristocrats = {
+		culture = tibetan
+		religion = placeholder
+		size = 82
+	}
+	clergymen = {
+		culture = burman
+		religion = placeholder
+		size = 190
+	}
+	clergymen = {
+		culture = tibetan
+		religion = placeholder
+		size = 42
+	}
+	artisans = {
+		culture = burman
+		religion = placeholder
+		size = 1496
+	}
+	artisans = {
+		culture = tibetan
+		religion = placeholder
+		size = 328
+	}
+	soldiers = {
+		culture = burman
+		religion = placeholder
+		size = 188
+	}
+	soldiers = {
+		culture = tibetan
+		religion = placeholder
+		size = 41
+	}
+	farmers = {
+		culture = burman
+		religion = placeholder
+		size = 15887
+	}
+	farmers = {
+		culture = tibetan
+		religion = placeholder
+		size = 3488
+	}
+	craftsmen = {
+		culture = burman
+		religion = placeholder
+		size = 563
+	}
+	craftsmen = {
+		culture = tibetan
+		religion = placeholder
+		size = 124
+	}
+}
+3350 = {
+	aristocrats = {
+		culture = tibetan
+		religion = placeholder
+		size = 1389
+	}
+	aristocrats = {
+		culture = south_chinese
+		religion = placeholder
+		size = 305
+	}
+	clergymen = {
+		culture = tibetan
+		religion = placeholder
+		size = 700
+	}
+	clergymen = {
+		culture = south_chinese
+		religion = placeholder
+		size = 153
+	}
+	artisans = {
+		culture = tibetan
+		religion = placeholder
+		size = 5597
+	}
+	artisans = {
+		culture = south_chinese
+		religion = placeholder
+		size = 1228
+	}
+	soldiers = {
+		culture = tibetan
+		religion = placeholder
+		size = 700
+	}
+	soldiers = {
+		culture = south_chinese
+		religion = placeholder
+		size = 153
+	}
+	farmers = {
+		culture = tibetan
+		religion = placeholder
+		size = 61576
+	}
+	farmers = {
+		culture = south_chinese
+		religion = placeholder
+		size = 13516
+	}
+}
+3351 = {
+	aristocrats = {
+		culture = burman
+		religion = placeholder
+		size = 848
+	}
+	aristocrats = {
+		culture = siamese
+		religion = placeholder
+		size = 186
+	}
+	clergymen = {
+		culture = burman
+		religion = placeholder
+		size = 442
+	}
+	clergymen = {
+		culture = siamese
+		religion = placeholder
+		size = 97
+	}
+	artisans = {
+		culture = burman
+		religion = placeholder
+		size = 3493
+	}
+	artisans = {
+		culture = siamese
+		religion = placeholder
+		size = 766
+	}
+	soldiers = {
+		culture = burman
+		religion = placeholder
+		size = 442
+	}
+	soldiers = {
+		culture = siamese
+		religion = placeholder
+		size = 97
+	}
+	farmers = {
+		culture = burman
+		religion = placeholder
+		size = 37128
+	}
+	farmers = {
+		culture = siamese
+		religion = placeholder
+		size = 8150
+	}
+	craftsmen = {
+		culture = burman
+		religion = placeholder
+		size = 1316
+	}
+	craftsmen = {
+		culture = siamese
+		religion = placeholder
+		size = 288
 	}
 }

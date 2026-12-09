@@ -2,4 +2,4 @@ owner = PEN
 controller = PEN
 add_core = PEN
 trade_goods = tea
-life_rating = 32
+life_rating = 33

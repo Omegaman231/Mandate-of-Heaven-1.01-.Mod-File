@@ -4344,90 +4344,150 @@
 }
 1086 = {
 	aristocrats = {
-		culture = tungusic
+		culture = japanese
 		religion = placeholder
-		size = 22
+		size = 361
 	}
 	clergymen = {
-		culture = tungusic
+		culture = japanese
 		religion = placeholder
-		size = 25
+		size = 180
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = placeholder
+		size = 36
 	}
 	artisans = {
-		culture = tungusic
+		culture = japanese
 		religion = placeholder
-		size = 80
+		size = 1427
+	}
+	soldiers = {
+		culture = japanese
+		religion = placeholder
+		size = 88
 	}
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 14
+		size = 182
+	}
+	farmers = {
+		culture = japanese
+		religion = placeholder
+		size = 5121
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 870
+		size = 10638
 	}
 }
 1087 = {
-	artisans = {
-		culture = tungusic
+	aristocrats = {
+		culture = japanese
 		religion = placeholder
-		size = 201
+		size = 603
 	}
-	farmers = {
-		culture = tungusic
+	clergymen = {
+		culture = japanese
 		religion = placeholder
-		size = 4799
+		size = 301
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = placeholder
+		size = 60
+	}
+	artisans = {
+		culture = japanese
+		religion = placeholder
+		size = 1200
+	}
+	soldiers = {
+		culture = japanese
+		religion = placeholder
+		size = 160
 	}
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 48
+		size = 292
+	}
+	farmers = {
+		culture = japanese
+		religion = placeholder
+		size = 9734
+	}
+	farmers = {
+		culture = tungusic
+		religion = placeholder
+		size = 17794
 	}
 }
 1088 = {
 	aristocrats = {
-		culture = tungusic
+		culture = japanese
 		religion = placeholder
-		size = 2914
+		size = 617
 	}
-	artisans = {
-		culture = tungusic
+	clergymen = {
+		culture = japanese
 		religion = placeholder
-		size = 209
-	}
-	soldiers = {
-		culture = tungusic
-		religion = placeholder
-		size = 370
-	}
-	farmers = {
-		culture = tungusic
-		religion = placeholder
-		size = 1781
+		size = 309
 	}
 	bureaucrats = {
-		culture = tungusic
+		culture = japanese
 		religion = placeholder
-		size = 10
+		size = 62
+	}
+	artisans = {
+		culture = japanese
+		religion = placeholder
+		size = 1220
+	}
+	soldiers = {
+		culture = japanese
+		religion = placeholder
+		size = 463
+	}
+	farmers = {
+		culture = japanese
+		religion = placeholder
+		size = 28181
 	}
 }
 1089 = {
+	aristocrats = {
+		culture = japanese
+		religion = placeholder
+		size = 359
+	}
+	clergymen = {
+		culture = japanese
+		religion = placeholder
+		size = 180
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = placeholder
+		size = 36
+	}
 	artisans = {
 		culture = japanese
 		religion = placeholder
-		size = 80
-	}
-	farmers = {
-		culture = japanese
-		religion = placeholder
-		size = 895
+		size = 1460
 	}
 	soldiers = {
 		culture = japanese
 		religion = placeholder
-		size = 9
+		size = 269
+	}
+	farmers = {
+		culture = japanese
+		religion = placeholder
+		size = 15648
 	}
 }
 2580 = {
