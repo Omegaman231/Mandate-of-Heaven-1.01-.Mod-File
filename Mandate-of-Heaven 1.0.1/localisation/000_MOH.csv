@@ -96,8 +96,8 @@ MIN;Nanyue;;;;;;;;;;;;;x
 MIN_ADJ;Nanyue;;;;;;;;;;;;;x
 KOR;Joseon;;;;;;;;;;;;;x
 KOR_ADJ;Joseon;;;;;;;;;;;;;x
-JAP;Yamato;;;;;;;;;;;;;x
-JAP_ADJ;Yamato;;;;;;;;;;;;;x
+JAP;Japan;;;;;;;;;;;;;x
+JAP_ADJ;Japanese;;;;;;;;;;;;;x
 MAN;Manchuria;;;;;;;;;;;;;x
 MAN_ADJ;Manchu;;;;;;;;;;;;;x
 MON;Mongolia;;;;;;;;;;;;;x
@@ -829,16 +829,16 @@ KOR_hms_government;Joseon;;;;;;;;;;;;;x
 KOR_democracy;Joseon;;;;;;;;;;;;;x
 KOR_theocracy;Joseon;;;;;;;;;;;;;x
 KOR_merchant_republic;Joseon;;;;;;;;;;;;;x
-JAP_proletarian_dictatorship;Yamato;;;;;;;;;;;;;x
-JAP_presidential_dictatorship;Yamato;;;;;;;;;;;;;x
-JAP_bourgeois_dictatorship;Yamato;;;;;;;;;;;;;x
-JAP_fascist_dictatorship;Yamato;;;;;;;;;;;;;x
-JAP_absolute_monarchy;Yamato;;;;;;;;;;;;;x
-JAP_prussian_constitutionalism;Yamato;;;;;;;;;;;;;x
-JAP_hms_government;Yamato;;;;;;;;;;;;;x
-JAP_democracy;Yamato;;;;;;;;;;;;;x
-JAP_theocracy;Yamato;;;;;;;;;;;;;x
-JAP_merchant_republic;Yamato;;;;;;;;;;;;;x
+JAP_proletarian_dictatorship;Japan;;;;;;;;;;;;;x
+JAP_presidential_dictatorship;Japan;;;;;;;;;;;;;x
+JAP_bourgeois_dictatorship;Japan;;;;;;;;;;;;;x
+JAP_fascist_dictatorship;Japan;;;;;;;;;;;;;x
+JAP_absolute_monarchy;Japan;;;;;;;;;;;;;x
+JAP_prussian_constitutionalism;Japan;;;;;;;;;;;;;x
+JAP_hms_government;Japan;;;;;;;;;;;;;x
+JAP_democracy;Japan;;;;;;;;;;;;;x
+JAP_theocracy;Japan;;;;;;;;;;;;;x
+JAP_merchant_republic;Japan;;;;;;;;;;;;;x
 MAN_proletarian_dictatorship;Manchuria;;;;;;;;;;;;;x
 MAN_presidential_dictatorship;Manchuria;;;;;;;;;;;;;x
 MAN_bourgeois_dictatorship;Manchuria;;;;;;;;;;;;;x
@@ -1320,3 +1320,4 @@ PROV2587;Murmansk;;;;;;;;;;;;;x
 RUS_2587;Murmansk;;;;;;;;;;;;;x
 pax_mongolica;Pax Mongolica;;;;;;;;;;;;;x
 pax_mongolica_desc;Swift columns on the march, in the tradition of the great khans.;;;;;;;;;;;;;x
+PROV3352;Nurgan;;;;;;;;;;;;;x

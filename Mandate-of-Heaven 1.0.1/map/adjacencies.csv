@@ -65,6 +65,7 @@
 837;827;sea;2765;0;Ionian Islands Strait
 966;1049;sea;2776;0;Strait of Azov
 3250;517;sea;2746;0;Strait of Gibraltar
+1086;3352;sea;2832;0;Strait of Tartary
 301;400;sea;2724;0;Calais-Canterbury
 502;501;sea;2748;0;Balearic Islands-Catalonia
 
@@ -2191,3 +2192,6 @@
 1800;1799;sea;0;0;Segu to Sikasso
 1794;1798;sea;0;0;Bougouni to Bamako
 1881;1798;sea;0;0;Dinguiraye to Bougouni
+3352;1084;sea;0;0;Nurgan to Utchan
+3352;2617;sea;0;0;Nurgan to Oula
+2832;3352;sea;0;0;#Tatar Straits

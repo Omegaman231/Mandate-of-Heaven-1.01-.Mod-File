@@ -120789,3 +120789,48 @@
     }
 
 }
+3352 = {
+    unit = {
+        x = 4983.000000
+        y = 1639.000000
+    }
+
+    text_position = {
+        x = 4983.000000
+        y = 1633.000000
+    }
+
+    text_scale = 2.350875
+    building_construction = {
+        x = 4977.000000
+        y = 1635.000000
+    }
+
+    military_construction = {
+        x = 4989.000000
+        y = 1635.000000
+    }
+
+    factory = {
+        x = 4978.000000
+        y = 1644.000000
+    }
+
+    building_position = {
+        fort = {
+            x = 4989.000000
+            y = 1643.000000
+        }
+
+        naval_base = {
+            x = 5000.000000
+            y = 1639.000000
+        }
+
+    }
+
+    building_rotation = {
+        naval_base = 3.074778
+    }
+
+}

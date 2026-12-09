@@ -4474,12 +4474,12 @@
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 29662
+		size = 27293
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 461900
+		size = 464269
 	}
 	craftsmen = {
 		culture = tungusic
@@ -4506,12 +4506,12 @@
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 23540
+		size = 20589
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 266342
+		size = 269293
 	}
 	craftsmen = {
 		culture = tungusic
@@ -4538,12 +4538,12 @@
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 19943
+		size = 17334
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 219577
+		size = 222186
 	}
 	craftsmen = {
 		culture = tungusic
@@ -4585,22 +4585,22 @@
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 21050
+		size = 18296
 	}
 	soldiers = {
 		culture = korean
 		religion = placeholder
-		size = 730
+		size = 634
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 194330
+		size = 197084
 	}
 	farmers = {
 		culture = korean
 		religion = placeholder
-		size = 46364
+		size = 46460
 	}
 	craftsmen = {
 		culture = tungusic

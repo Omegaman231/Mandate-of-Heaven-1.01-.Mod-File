@@ -4260,27 +4260,27 @@
 	aristocrats = {
 		culture = tungusic
 		religion = placeholder
-		size = 4268
+		size = 3599
 	}
 	clergymen = {
 		culture = tungusic
 		religion = placeholder
-		size = 2324
+		size = 1960
 	}
 	artisans = {
 		culture = tungusic
 		religion = placeholder
-		size = 19047
+		size = 16062
 	}
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 3387
+		size = 2856
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 209885
+		size = 176994
 	}
 }
 1084 = {
@@ -4334,12 +4334,12 @@
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 18750
+		size = 16297
 	}
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 218256
+		size = 220709
 	}
 }
 1086 = {
@@ -4741,12 +4741,12 @@
 	farmers = {
 		culture = tungusic
 		religion = placeholder
-		size = 58576
+		size = 59175
 	}
 	soldiers = {
 		culture = tungusic
 		religion = placeholder
-		size = 4574
+		size = 3975
 	}
 }
 2642 = {
@@ -5618,5 +5618,32 @@
 		culture = tungusic
 		religion = placeholder
 		size = 230
+	}
+}
+3352 = {
+	aristocrats = {
+		culture = tungusic
+		religion = placeholder
+		size = 669
+	}
+	clergymen = {
+		culture = tungusic
+		religion = placeholder
+		size = 364
+	}
+	artisans = {
+		culture = tungusic
+		religion = placeholder
+		size = 2985
+	}
+	soldiers = {
+		culture = tungusic
+		religion = placeholder
+		size = 531
+	}
+	farmers = {
+		culture = tungusic
+		religion = placeholder
+		size = 32891
 	}
 }
