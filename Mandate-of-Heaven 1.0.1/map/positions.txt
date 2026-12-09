@@ -36905,8 +36905,8 @@
     }
 
     factory = {
-        x = 3393.899902
-        y = 1339.199951
+        x = 3391.000000
+        y = 1338.000000
     }
 
     building_position = {
@@ -37016,8 +37016,8 @@
 
     text_scale = 3.599999
     building_construction = {
-        x = 3404.000000
-        y = 1322.000000
+        x = 3408.000000
+        y = 1323.000000
     }
 
     military_construction = {
