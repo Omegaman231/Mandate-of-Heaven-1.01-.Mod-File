@@ -4,4 +4,4 @@ add_core = MON
 add_core = ZHA
 trade_goods = tea
 life_rating = 33
-fort = 2
+fort = 1
