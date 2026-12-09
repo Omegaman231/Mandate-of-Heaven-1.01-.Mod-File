@@ -2,7 +2,6 @@ political_decisions = {
 	tib_turkic_brothers = {
 		potential = {
 			tag = TIB
-			year = 1860
 			NOT = { accepted_culture = sogdian }
 		}
 		allow = {
