@@ -1,0 +1,80 @@
+# Mandate of Heaven - a new China chooses where to seat the court
+country_event = {
+	id = 950500
+	title = "moh_chi_capital_title"
+	desc = "moh_chi_capital_desc"
+	picture = "Administration"
+
+	trigger = {
+		tag = CHI
+		NOT = { has_country_flag = chi_capital_chosen }
+		owns = 3353
+		owns = 1578
+		owns = 1604
+		owns = 1510
+		owns = 2221
+		owns = 1559
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = "moh_chi_capital_opt_beijing"
+		set_country_flag = chi_capital_chosen
+		capital = 3353
+		3353 = {
+			life_rating = 7
+		}
+	}
+
+	option = {
+		name = "moh_chi_capital_opt_chengdu"
+		set_country_flag = chi_capital_chosen
+		capital = 1578
+		1578 = {
+			life_rating = 7
+			any_pop = { reduce_pop = 1.15 }
+		}
+	}
+
+	option = {
+		name = "moh_chi_capital_opt_hangzhou"
+		set_country_flag = chi_capital_chosen
+		capital = 1604
+		1604 = {
+			life_rating = 7
+			any_pop = { reduce_pop = 1.10 }
+		}
+	}
+
+	option = {
+		name = "moh_chi_capital_opt_luoyang"
+		set_country_flag = chi_capital_chosen
+		capital = 1510
+		1510 = {
+			life_rating = 7
+			any_pop = { reduce_pop = 1.10 }
+		}
+	}
+
+	option = {
+		name = "moh_chi_capital_opt_nanjing"
+		set_country_flag = chi_capital_chosen
+		capital = 2221
+		2221 = {
+			life_rating = 7
+		}
+	}
+
+	option = {
+		name = "moh_chi_capital_opt_xian"
+		set_country_flag = chi_capital_chosen
+		capital = 1559
+		1559 = {
+			life_rating = 7
+			any_pop = { reduce_pop = 1.10 }
+		}
+	}
+}

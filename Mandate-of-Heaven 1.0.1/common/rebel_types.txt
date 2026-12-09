@@ -3169,7 +3169,7 @@ zombie_rebels = {
 		1587 = { controlled_by = REB } #Tibet
 		1600 = { controlled_by = REB } #Xinjiang
 		1601 = { controlled_by = REB } #Yunnan
-		1612 = { controlled_by = REB } #China
+		3353 = { controlled_by = REB } #China
 		1624 = { controlled_by = REB } #Korea
 		1649 = { controlled_by = REB } #Japan
 		1680 = { controlled_by = REB } #Morocco

@@ -66079,53 +66079,48 @@
 } # Tangshan
 
 1616 = {
-    text_position = {
-        x = 4607.000000
-        y = 1448.000000
+    unit = {
+        x = 4599.000000
+        y = 1466.000000
     }
 
-    text_scale = 4.399998
+    text_position = {
+        x = 4599.000000
+        y = 1461.000000
+    }
+
+    text_scale = 3.681224
     building_construction = {
         x = 4594.000000
-        y = 1460.000000
+        y = 1463.000000
     }
 
     military_construction = {
-        x = 4608.000000
-        y = 1446.000000
+        x = 4604.000000
+        y = 1463.000000
     }
 
     factory = {
-        x = 4584.000000
-        y = 1469.000000
+        x = 4595.000000
+        y = 1470.000000
     }
 
     building_position = {
         fort = {
-            x = 4642.000000
-            y = 1424.000000
+            x = 4604.000000
+            y = 1469.000000
         }
 
-        naval_base = {
-            x = 4645.700195
-            y = 1419.699951
-        }
-
-    }
-
-    spawn_railway_track = {
-        {
-            x = 4571.000000
-            y = 1458.000000
+        railroad = {
+            x = 4597.000000
+            y = 1468.000000
         }
 
     }
 
-    building_rotation = {
-        naval_base = 4.014258
-    }
+}
 
-} # Tianjin
+ # Tianjin
 
 1617 = {
     unit = {
@@ -120831,6 +120826,56 @@
 
     building_rotation = {
         naval_base = 3.074778
+    }
+
+}
+3353 = {
+    unit = {
+        x = 4626.000000
+        y = 1431.000000
+    }
+
+    text_position = {
+        x = 4626.000000
+        y = 1426.000000
+    }
+
+    text_scale = 2.410098
+    building_construction = {
+        x = 4621.000000
+        y = 1428.000000
+    }
+
+    military_construction = {
+        x = 4631.000000
+        y = 1428.000000
+    }
+
+    factory = {
+        x = 4622.000000
+        y = 1435.000000
+    }
+
+    building_position = {
+        fort = {
+            x = 4631.000000
+            y = 1434.000000
+        }
+
+        naval_base = {
+            x = 4645.000000
+            y = 1420.000000
+        }
+
+        railroad = {
+            x = 4624.000000
+            y = 1433.000000
+        }
+
+    }
+
+    building_rotation = {
+        naval_base = 3.981814
     }
 
 }

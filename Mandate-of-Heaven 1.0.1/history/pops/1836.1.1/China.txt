@@ -6719,82 +6719,82 @@
 	aristocrats = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 6617
+		size = 3300
 	}
 	aristocrats = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 1452
+		size = 724
 	}
 	bureaucrats = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 22336
+		size = 11139
 	}
 	bureaucrats = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 4896
+		size = 2442
 	}
 	officers = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 2337
+		size = 1165
 	}
 	officers = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 513
+		size = 256
 	}
 	clergymen = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 3198
+		size = 1595
 	}
 	clergymen = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 702
+		size = 350
 	}
 	artisans = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 40524
+		size = 20210
 	}
 	artisans = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 8973
+		size = 4475
 	}
 	soldiers = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 14904
+		size = 7433
 	}
 	soldiers = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 1296
+		size = 646
 	}
 	farmers = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 219155
+		size = 109296
 	}
 	farmers = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 49860
+		size = 24866
 	}
 	craftsmen = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 18094
+		size = 9024
 	}
 	craftsmen = {
 		culture = nw_chinese
 		religion = placeholder
-		size = 4117
+		size = 2053
 	}
 }
 1613 = {
@@ -6977,52 +6977,52 @@
 	aristocrats = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 4437
+		size = 3106
 	}
 	aristocrats = {
 		culture = mongolic
 		religion = placeholder
-		size = 2185
+		size = 1529
 	}
 	clergymen = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 2226
+		size = 1558
 	}
 	clergymen = {
 		culture = mongolic
 		religion = placeholder
-		size = 1096
+		size = 767
 	}
 	artisans = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 17755
+		size = 12429
 	}
 	artisans = {
 		culture = mongolic
 		religion = placeholder
-		size = 8812
+		size = 6168
 	}
 	soldiers = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 9579
+		size = 6705
 	}
 	soldiers = {
 		culture = mongolic
 		religion = placeholder
-		size = 2743
+		size = 1920
 	}
 	farmers = {
 		culture = ne_chinese
 		religion = placeholder
-		size = 188508
+		size = 131956
 	}
 	farmers = {
 		culture = mongolic
 		religion = placeholder
-		size = 94755
+		size = 66329
 	}
 }
 1617 = {
@@ -7456,5 +7456,112 @@
 		culture = siamese
 		religion = placeholder
 		size = 288
+	}
+}
+3353 = {
+	aristocrats = {
+		culture = mongolic
+		religion = placeholder
+		size = 656
+	}
+	aristocrats = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 4648
+	}
+	aristocrats = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 728
+	}
+	bureaucrats = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 11197
+	}
+	bureaucrats = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 2454
+	}
+	officers = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 1172
+	}
+	officers = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 257
+	}
+	clergymen = {
+		culture = mongolic
+		religion = placeholder
+		size = 329
+	}
+	clergymen = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 2271
+	}
+	clergymen = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 352
+	}
+	artisans = {
+		culture = mongolic
+		religion = placeholder
+		size = 2644
+	}
+	artisans = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 25640
+	}
+	artisans = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 4498
+	}
+	soldiers = {
+		culture = mongolic
+		religion = placeholder
+		size = 823
+	}
+	soldiers = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 10345
+	}
+	soldiers = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 650
+	}
+	farmers = {
+		culture = mongolic
+		religion = placeholder
+		size = 28426
+	}
+	farmers = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 166411
+	}
+	farmers = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 24994
+	}
+	craftsmen = {
+		culture = ne_chinese
+		religion = placeholder
+		size = 9070
+	}
+	craftsmen = {
+		culture = nw_chinese
+		religion = placeholder
+		size = 2064
 	}
 }

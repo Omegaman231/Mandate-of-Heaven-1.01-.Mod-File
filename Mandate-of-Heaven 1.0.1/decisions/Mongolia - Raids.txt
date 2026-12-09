@@ -110,18 +110,18 @@ political_decisions = {
 	mon_raid_beijing = {
 		potential = {
 			tag = MON
-			controls = 1612
-			NOT = { owns = 1612 }
+			controls = 3353
+			NOT = { owns = 3353 }
 			NOT = { has_country_flag = mon_raid_beijing }
 		}
 		allow = {
-			controls = 1612
+			controls = 3353
 		}
 		effect = {
 			set_country_flag = mon_raid_beijing
 			treasury = 300000
-			1612 = { owner = { country_event = 96100 } }
-			1612 = { any_pop = { reduce_pop = 0.65 } }
+			3353 = { owner = { country_event = 96100 } }
+			3353 = { any_pop = { reduce_pop = 0.65 } }
 		}
 		ai_will_do = { factor = 1 }
 	}

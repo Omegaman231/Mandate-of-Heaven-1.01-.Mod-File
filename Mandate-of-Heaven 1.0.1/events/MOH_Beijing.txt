@@ -6,8 +6,8 @@ country_event = {
 	picture = "war_ended"
 
 	trigger = {
-		owns = 1612 # Beijing
-		1612 = { OR = { controlled_by = MON controlled_by = MAN } }
+		owns = 3353 # Beijing
+		3353 = { OR = { controlled_by = MON controlled_by = MAN } }
 		NOT = { tag = MON }
 		NOT = { tag = MAN }
 		NOT = { tag = CHI }

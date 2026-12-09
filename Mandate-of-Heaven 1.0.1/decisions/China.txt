@@ -57,7 +57,7 @@ political_decisions = {
 			NOT = { exists = CHI }
 		}
 		allow = {
-			owns = 1612
+			owns = 3353
 			owns = 1578
 			owns = 1604
 			owns = 1510
@@ -153,7 +153,7 @@ political_decisions = {
 			NOT = { has_country_flag = second_dynasty }
 		}
 		allow = {
-			owns = 1612
+			owns = 3353
 			owns = 1578
 			owns = 1604
 			owns = 1510

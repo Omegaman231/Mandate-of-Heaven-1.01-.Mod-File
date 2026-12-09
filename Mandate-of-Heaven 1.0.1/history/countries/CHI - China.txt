@@ -1,4 +1,4 @@
-capital = 1612
+capital = 3353
 non_state_culture_literacy = 0.01
 primary_culture = south_chinese
 religion = placeholder

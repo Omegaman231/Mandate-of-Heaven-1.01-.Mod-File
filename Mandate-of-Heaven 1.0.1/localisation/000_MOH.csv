@@ -1321,3 +1321,14 @@ RUS_2587;Murmansk;;;;;;;;;;;;;x
 pax_mongolica;Pax Mongolica;;;;;;;;;;;;;x
 pax_mongolica_desc;Swift columns on the march, in the tradition of the great khans.;;;;;;;;;;;;;x
 PROV3352;Nurgan;;;;;;;;;;;;;x
+PROV1612;Baoding;;;;;;;;;;;;;x
+PROV1616;Kalgan;;;;;;;;;;;;;x
+PROV3353;Beijing;;;;;;;;;;;;;x
+moh_chi_capital_title;Seat of the Mandate;;;;;;;;;;;;;x
+moh_chi_capital_desc;The realm is united once more under one throne. Where the court sits will shape the empire for generations to come.;;;;;;;;;;;;;x
+moh_chi_capital_opt_beijing;Beijing;;;;;;;;;;;;;x
+moh_chi_capital_opt_chengdu;Chengdu;;;;;;;;;;;;;x
+moh_chi_capital_opt_hangzhou;Hangzhou;;;;;;;;;;;;;x
+moh_chi_capital_opt_luoyang;Luoyang;;;;;;;;;;;;;x
+moh_chi_capital_opt_nanjing;Nanjing;;;;;;;;;;;;;x
+moh_chi_capital_opt_xian;Xi'an;;;;;;;;;;;;;x
