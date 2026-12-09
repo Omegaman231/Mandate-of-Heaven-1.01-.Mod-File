@@ -168,11 +168,11 @@ consumer_goods = {
 		color = { 100 69 30 }
 	}
 	tea = {	
-		cost = 0.57
+		cost = 0.684
 		color = { 201 135 15 }
 	}
 	coffee = { 
-		cost = 0.704
+		cost = 1.408
 		color = { 27 19 7 }
 	}
 	opium = { 
