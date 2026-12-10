@@ -1610,7 +1610,7 @@ place_in_the_sun_medium = {
 	is_triggered_only = yes
 	months = 12
 	
-	construction_speed = 0.8
+	construction_speed = 0.5
 
 	badboy_factor = 0.6
 	prestige_factor = 2
@@ -3205,7 +3205,7 @@ demand_concession_casus_belli_medium = {
 	sprite_index = 7
 	is_triggered_only = yes
 	months = 0
-	construction_speed = 0.8
+	construction_speed = 0.5
 	crisis = no
 	
 	badboy_factor = 0.8
@@ -3281,7 +3281,7 @@ demand_concession_casus_belli_large = {
 	sprite_index = 7
 	is_triggered_only = yes
 	months = 0
-	construction_speed = 0.9
+	construction_speed = 0.5
 	crisis = no
 	
 	badboy_factor = 1.1
