@@ -227,4 +227,20 @@ political_decisions = {
 		}
 		ai_will_do = { factor = 1 }
 	}
+	rome_crisis_fix = {
+		potential = {
+			tag = ROM
+			year = 1861
+			NOT = { has_country_flag = rome_crisis_approaches }
+		}
+		allow = {
+		}
+		effect = {
+			set_country_flag = rome_crisis_approaches
+			country_event = { id = 950003 days = 331 }
+			country_event = { id = 950004 days = 341 }
+			country_event = { id = 950002 days = 361 }
+		}
+		ai_will_do = { factor = 1 }
+	}
 }

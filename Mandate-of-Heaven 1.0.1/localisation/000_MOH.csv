@@ -1335,3 +1335,5 @@ moh_chi_capital_opt_xian;Xi'an;;;;;;;;;;;;;x
 moh_bureaucrat_warning_title;Promote Bureaucrats in Accepted Pop Regions!;;;;;;;;;;;;;x
 moh_bureaucrat_warning_desc;Bureaucrat percentages are low across our lands, and this will dramatically slow our national focuses until it is fixed. Regions can be promoted to 3% or more bureaucrats without consequences.;;;;;;;;;;;;;x
 moh_bureaucrat_warning_opt;Understood;;;;;;;;;;;;;x
+rome_crisis_fix_title;1860 crisis fix;;;;;;;;;;;;;x
+rome_crisis_fix_desc;Starts the crisis events if they did not fire in 1860.;;;;;;;;;;;;;x
