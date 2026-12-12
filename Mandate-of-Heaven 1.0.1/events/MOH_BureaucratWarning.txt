@@ -1,0 +1,22 @@
+# Game start warning about low bureaucrat percentages, sent to every country
+country_event = {
+	id = 950600
+	title = "moh_bureaucrat_warning_title"
+	desc = "moh_bureaucrat_warning_desc"
+	picture = "Administration"
+
+	fire_only_once = yes
+
+	trigger = {
+		NOT = { year = 1837 }
+		NOT = { has_country_flag = moh_bureaucrat_warning }
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = "moh_bureaucrat_warning_opt"
+		set_country_flag = moh_bureaucrat_warning
+		treasury = 20000
+	}
+}

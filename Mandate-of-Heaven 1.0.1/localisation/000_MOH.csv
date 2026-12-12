@@ -1332,3 +1332,6 @@ moh_chi_capital_opt_hangzhou;Hangzhou;;;;;;;;;;;;;x
 moh_chi_capital_opt_luoyang;Luoyang;;;;;;;;;;;;;x
 moh_chi_capital_opt_nanjing;Nanjing;;;;;;;;;;;;;x
 moh_chi_capital_opt_xian;Xi'an;;;;;;;;;;;;;x
+moh_bureaucrat_warning_title;Promote Bureaucrats in Accepted Pop Regions!;;;;;;;;;;;;;x
+moh_bureaucrat_warning_desc;Bureaucrat percentages are low across our lands, and this will dramatically slow our national focuses until it is fixed. Regions can be promoted to 3% or more bureaucrats without consequences.;;;;;;;;;;;;;x
+moh_bureaucrat_warning_opt;Understood;;;;;;;;;;;;;x

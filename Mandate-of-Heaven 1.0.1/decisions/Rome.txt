@@ -84,10 +84,7 @@ political_decisions = {
 			HAN_536 = { owned_by = THIS } # Lower Saxony
 			SAX_558 = { owned_by = THIS } # Sachsen
 			PRU_581 = { owned_by = THIS } # Westfalen
-			595 = { owned_by = THIS } # Franken
-			596 = { owned_by = THIS }
-			597 = { owned_by = THIS }
-			598 = { owned_by = THIS }
+			602 = { owned_by = THIS } # Regensburg
 			AUS_625 = { owned_by = THIS } # Bohemia
 		}
 		effect = {
@@ -95,43 +92,55 @@ political_decisions = {
 			set_global_flag = germania_life_rating_granted
 			NET_385 = { # Friesland
 				add_core = THIS
-				life_rating = 5
+				life_rating = 13
 			}
 			HAN_536 = { # Lower Saxony
 				add_core = THIS
-				life_rating = 5
+				life_rating = 13
 			}
 			SAX_558 = { # Sachsen
 				add_core = THIS
-				life_rating = 5
+				life_rating = 13
 			}
 			PRU_581 = { # Westfalen
 				add_core = THIS
-				life_rating = 5
+				life_rating = 13
 			}
-			BAV_595 = { # Franken
+			595 = { # Nuremberg
 				add_core = THIS
-				life_rating = 5
+				life_rating = 13
+			}
+			596 = { # Aschaffenburg
+				add_core = THIS
+				life_rating = 13
+			}
+			597 = { # Wurzburg
+				add_core = THIS
+				life_rating = 13
+			}
+			598 = { # Bayreuth
+				add_core = THIS
+				life_rating = 13
+			}
+			601 = { # Ingolstadt
+				add_core = THIS
+				life_rating = 13
+			}
+			602 = { # Regensburg
+				add_core = THIS
+				life_rating = 13
 			}
 			AUS_625 = { # Bohemia
 				add_core = THIS
-				life_rating = 5
+				life_rating = 13
 			}
-			619 = { # Osterreich
+			619 = { # Vienna
 				add_core = THIS
-				life_rating = 5
+				life_rating = 13
 			}
-			620 = {
+			621 = { # Krems
 				add_core = THIS
-				life_rating = 5
-			}
-			621 = {
-				add_core = THIS
-				life_rating = 5
-			}
-			622 = {
-				add_core = THIS
-				life_rating = 5
+				life_rating = 13
 			}
 		}
 		ai_will_do = { factor = 1 }
@@ -148,10 +157,7 @@ political_decisions = {
 			HAN_536 = { owned_by = THIS } # Lower Saxony
 			SAX_558 = { owned_by = THIS } # Sachsen
 			PRU_581 = { owned_by = THIS } # Westfalen
-			595 = { owned_by = THIS } # Franken
-			596 = { owned_by = THIS }
-			597 = { owned_by = THIS }
-			598 = { owned_by = THIS }
+			602 = { owned_by = THIS } # Regensburg
 			AUS_625 = { owned_by = THIS } # Bohemia
 		}
 		effect = {
@@ -168,22 +174,31 @@ political_decisions = {
 			PRU_581 = { # Westfalen
 				add_core = THIS
 			}
-			BAV_595 = { # Franken
+			595 = { # Nuremberg
+				add_core = THIS
+			}
+			596 = { # Aschaffenburg
+				add_core = THIS
+			}
+			597 = { # Wurzburg
+				add_core = THIS
+			}
+			598 = { # Bayreuth
+				add_core = THIS
+			}
+			601 = { # Ingolstadt
+				add_core = THIS
+			}
+			602 = { # Regensburg
 				add_core = THIS
 			}
 			AUS_625 = { # Bohemia
 				add_core = THIS
 			}
-			619 = { # Osterreich
+			619 = { # Vienna
 				add_core = THIS
 			}
-			620 = {
-				add_core = THIS
-			}
-			621 = {
-				add_core = THIS
-			}
-			622 = {
+			621 = { # Krems
 				add_core = THIS
 			}
 		}
