@@ -2963,37 +2963,37 @@
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 247
+		size = 284
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 435
+		size = 500
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 3234
+		size = 3719
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 1115
+		size = 1282
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 700
+		size = 805
 	}
 	officers = {
 		culture = sogdian
 		religion = placeholder
-		size = 75
+		size = 86
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 35334
+		size = 40634
 	}
 }
 1053 = {

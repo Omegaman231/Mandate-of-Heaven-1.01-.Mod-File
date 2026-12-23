@@ -2,567 +2,567 @@
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 3000
+		size = 3450
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 2000
+		size = 2300
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 1077
+		size = 1239
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 718
+		size = 826
 	}
 	officers = {
 		culture = persian
 		religion = placeholder
-		size = 584
+		size = 672
 	}
 	officers = {
 		culture = sogdian
 		religion = placeholder
-		size = 390
+		size = 448
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 1492
+		size = 1716
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 995
+		size = 1144
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 6660
+		size = 7659
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 4440
+		size = 5106
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 7350
+		size = 8452
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 4900
+		size = 5635
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 159294
+		size = 183188
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 106196
+		size = 122125
 	}
 }
 1210 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1064
+		size = 1224
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 710
+		size = 816
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 502
+		size = 577
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 335
+		size = 385
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 2460
+		size = 2829
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1640
+		size = 1886
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 3060
+		size = 3519
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 2040
+		size = 2346
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 43695
+		size = 50249
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 29130
+		size = 33500
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 307
+		size = 353
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 204
+		size = 235
 	}
 }
 1211 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1500
+		size = 1725
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 1000
+		size = 1150
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 773
+		size = 889
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 515
+		size = 592
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 2430
+		size = 2794
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1620
+		size = 1863
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 780
+		size = 897
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 520
+		size = 598
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 71452
+		size = 82170
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 47634
+		size = 54779
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 464
+		size = 534
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 310
+		size = 356
 	}
 }
 1212 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1291
+		size = 1485
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 283
+		size = 325
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 666
+		size = 766
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 146
+		size = 168
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 5316
+		size = 6113
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1167
+		size = 1342
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 4182
+		size = 4809
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 918
+		size = 1056
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 54646
+		size = 62843
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 11995
+		size = 13794
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 399
+		size = 459
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 88
+		size = 101
 	}
 }
 1213 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1619
+		size = 1862
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 355
+		size = 408
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 820
+		size = 943
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 180
+		size = 207
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 6723
+		size = 7731
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1476
+		size = 1697
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 3136
+		size = 3606
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 688
+		size = 791
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 71898
+		size = 82683
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 15781
+		size = 18148
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 508
+		size = 584
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 112
+		size = 129
 	}
 }
 1214 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1934
+		size = 2224
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 341
+		size = 392
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 989
+		size = 1137
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 174
+		size = 200
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 7809
+		size = 8980
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1378
+		size = 1585
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 6718
+		size = 7726
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 1185
+		size = 1363
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 77943
+		size = 89634
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 13755
+		size = 15818
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 575
+		size = 661
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 102
+		size = 117
 	}
 }
 1215 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1509
+		size = 1735
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 266
+		size = 306
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 797
+		size = 917
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 141
+		size = 162
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 6250
+		size = 7187
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1103
+		size = 1268
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 2133
+		size = 2453
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 376
+		size = 432
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 67556
+		size = 77689
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 11922
+		size = 13710
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 473
+		size = 544
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 83
+		size = 95
 	}
 }
 1216 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 780
+		size = 897
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 520
+		size = 598
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 404
+		size = 465
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 270
+		size = 310
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 2010
+		size = 2312
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1340
+		size = 1541
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 2400
+		size = 2760
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 1600
+		size = 1840
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 34548
+		size = 39730
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 23032
+		size = 26487
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 242
+		size = 278
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 162
+		size = 186
 	}
 }
 1217 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1271
+		size = 1462
 	}
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 279
+		size = 321
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 656
+		size = 754
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 144
+		size = 166
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 5349
+		size = 6151
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 1174
+		size = 1350
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 1832
+		size = 2107
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 402
+		size = 462
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 58081
+		size = 66793
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 12749
+		size = 14661
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 406
+		size = 467
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 89
+		size = 102
 	}
 }

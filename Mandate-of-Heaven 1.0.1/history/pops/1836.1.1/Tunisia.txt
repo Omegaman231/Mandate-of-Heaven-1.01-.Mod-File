@@ -2,296 +2,296 @@
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 1815
+		size = 2722
 	}
 	bureaucrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 27
+		size = 40
 	}
 	officers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 250
+		size = 375
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 984
+		size = 1476
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 26860
+		size = 40290
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 4638
+		size = 6957
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 61034
+		size = 91551
 	}
 }
 1726 = {
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 675
+		size = 1012
 	}
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 290
+		size = 435
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 366
+		size = 549
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 157
+		size = 236
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 2622
+		size = 3933
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1124
+		size = 1686
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 893
+		size = 1340
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 383
+		size = 574
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 32047
+		size = 48070
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 13735
+		size = 20602
 	}
 }
 1727 = {
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 226
+		size = 339
 	}
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 97
+		size = 146
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 139
+		size = 208
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 60
+		size = 90
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 916
+		size = 1374
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 393
+		size = 590
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 556
+		size = 834
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 238
+		size = 357
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 12372
+		size = 18558
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 5302
+		size = 7953
 	}
 }
 1728 = {
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 441
+		size = 662
 	}
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 189
+		size = 284
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 204
+		size = 306
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 88
+		size = 132
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 1838
+		size = 2757
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 788
+		size = 1182
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 556
+		size = 834
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 238
+		size = 357
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 25835
+		size = 38752
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 11072
+		size = 16608
 	}
 }
 1729 = {
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 176
+		size = 264
 	}
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 76
+		size = 114
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 100
+		size = 150
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 43
+		size = 64
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 723
+		size = 1084
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 310
+		size = 465
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 153
+		size = 230
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 66
+		size = 99
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 11034
+		size = 16551
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 4729
+		size = 7094
 	}
 }
 1730 = {
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 456
+		size = 684
 	}
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 195
+		size = 292
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 207
+		size = 310
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 88
+		size = 132
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 1903
+		size = 2854
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 816
+		size = 1224
 	}
 	soldiers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 556
+		size = 834
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 238
+		size = 357
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 22164
+		size = 33246
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 9499
+		size = 14248
 	}
 }

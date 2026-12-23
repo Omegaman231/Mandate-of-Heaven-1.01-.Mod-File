@@ -34,228 +34,228 @@
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 287
+		size = 330
 	}
 	aristocrats = {
 		culture = punjabi
 		religion = placeholder
-		size = 63
+		size = 72
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 266
+		size = 306
 	}
 	clergymen = {
 		culture = punjabi
 		religion = placeholder
-		size = 58
+		size = 67
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 3095
+		size = 3559
 	}
 	artisans = {
 		culture = punjabi
 		religion = placeholder
-		size = 679
+		size = 781
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 1481
+		size = 1703
 	}
 	soldiers = {
 		culture = punjabi
 		religion = placeholder
-		size = 325
+		size = 374
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 15904
+		size = 18290
 	}
 	farmers = {
 		culture = punjabi
 		religion = placeholder
-		size = 3491
+		size = 4015
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 127
+		size = 146
 	}
 	bureaucrats = {
 		culture = punjabi
 		religion = placeholder
-		size = 28
+		size = 32
 	}
 }
 1220 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 250
+		size = 288
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 250
+		size = 288
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 1587
+		size = 1825
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 1137
+		size = 1308
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 12916
+		size = 14853
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 97
+		size = 112
 	}
 }
 1221 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 205
+		size = 236
 	}
 	aristocrats = {
 		culture = punjabi
 		religion = placeholder
-		size = 45
+		size = 52
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 102
+		size = 117
 	}
 	bureaucrats = {
 		culture = punjabi
 		religion = placeholder
-		size = 22
+		size = 25
 	}
 	officers = {
 		culture = persian
 		religion = placeholder
-		size = 61
+		size = 70
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 205
+		size = 236
 	}
 	clergymen = {
 		culture = punjabi
 		religion = placeholder
-		size = 45
+		size = 52
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 1534
+		size = 1764
 	}
 	artisans = {
 		culture = punjabi
 		religion = placeholder
-		size = 337
+		size = 388
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 1187
+		size = 1365
 	}
 	soldiers = {
 		culture = punjabi
 		religion = placeholder
-		size = 261
+		size = 300
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 13677
+		size = 15729
 	}
 	farmers = {
 		culture = punjabi
 		religion = placeholder
-		size = 3002
+		size = 3452
 	}
 }
 1222 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 287
+		size = 330
 	}
 	aristocrats = {
 		culture = punjabi
 		religion = placeholder
-		size = 63
+		size = 72
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 161
+		size = 185
 	}
 	officers = {
 		culture = persian
 		religion = placeholder
-		size = 20
+		size = 23
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 246
+		size = 283
 	}
 	clergymen = {
 		culture = punjabi
 		religion = placeholder
-		size = 54
+		size = 62
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 1995
+		size = 2294
 	}
 	artisans = {
 		culture = punjabi
 		religion = placeholder
-		size = 438
+		size = 504
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 902
+		size = 1037
 	}
 	soldiers = {
 		culture = punjabi
 		religion = placeholder
-		size = 198
+		size = 228
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 21910
+		size = 25196
 	}
 	farmers = {
 		culture = punjabi
 		religion = placeholder
-		size = 4810
+		size = 5532
 	}
 	bureaucrats = {
 		culture = punjabi
 		religion = placeholder
-		size = 26
+		size = 30
 	}
 }
 1223 = {

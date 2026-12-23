@@ -255,233 +255,233 @@
 	aristocrats = {
 		culture = greco_roman
 		religion = placeholder
-		size = 80
+		size = 92
 	}
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 278
+		size = 320
 	}
 	aristocrats = {
 		culture = berber
 		religion = placeholder
-		size = 23
+		size = 26
 	}
 	clergymen = {
 		culture = greco_roman
 		religion = placeholder
-		size = 41
-	}
-	clergymen = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 143
-	}
-	clergymen = {
-		culture = berber
-		religion = placeholder
-		size = 12
-	}
-	artisans = {
-		culture = greco_roman
-		religion = placeholder
-		size = 992
-	}
-	artisans = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 3448
-	}
-	artisans = {
-		culture = berber
-		religion = placeholder
-		size = 284
-	}
-	soldiers = {
-		culture = greco_roman
-		religion = placeholder
-		size = 457
-	}
-	soldiers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 1589
-	}
-	soldiers = {
-		culture = berber
-		religion = placeholder
-		size = 130
-	}
-	farmers = {
-		culture = greco_roman
-		religion = placeholder
-		size = 34824
-	}
-	farmers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 121056
-	}
-	farmers = {
-		culture = berber
-		religion = placeholder
-		size = 9950
-	}
-}
-1736 = {
-	aristocrats = {
-		culture = greco_roman
-		religion = placeholder
-		size = 35
-	}
-	aristocrats = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 123
-	}
-	aristocrats = {
-		culture = berber
-		religion = placeholder
-		size = 10
-	}
-	clergymen = {
-		culture = greco_roman
-		religion = placeholder
-		size = 22
-	}
-	clergymen = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 58
-	}
-	clergymen = {
-		culture = berber
-		religion = placeholder
-		size = 6
-	}
-	artisans = {
-		culture = greco_roman
-		religion = placeholder
-		size = 170
-	}
-	artisans = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 590
-	}
-	artisans = {
-		culture = berber
-		religion = placeholder
-		size = 49
-	}
-	soldiers = {
-		culture = greco_roman
-		religion = placeholder
-		size = 41
-	}
-	soldiers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 108
-	}
-	soldiers = {
-		culture = berber
-		religion = placeholder
-		size = 11
-	}
-	farmers = {
-		culture = greco_roman
-		religion = placeholder
-		size = 2419
-	}
-	farmers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 8432
-	}
-	farmers = {
-		culture = berber
-		religion = placeholder
-		size = 707
-	}
-}
-1737 = {
-	aristocrats = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 204
-	}
-	aristocrats = {
-		culture = greco_roman
-		religion = placeholder
-		size = 52
+		size = 47
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
 		size = 164
 	}
-	artisans = {
-		culture = eastern_roman
+	clergymen = {
+		culture = berber
 		religion = placeholder
-		size = 1345
+		size = 14
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 354
+		size = 1141
+	}
+	artisans = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 3965
+	}
+	artisans = {
+		culture = berber
+		religion = placeholder
+		size = 327
+	}
+	soldiers = {
+		culture = greco_roman
+		religion = placeholder
+		size = 526
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1020
+		size = 1827
 	}
-	farmers = {
-		culture = eastern_roman
+	soldiers = {
+		culture = berber
 		religion = placeholder
-		size = 17761
+		size = 150
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 4678
+		size = 40048
+	}
+	farmers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 139214
+	}
+	farmers = {
+		culture = berber
+		religion = placeholder
+		size = 11442
+	}
+}
+1736 = {
+	aristocrats = {
+		culture = greco_roman
+		religion = placeholder
+		size = 40
+	}
+	aristocrats = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 141
+	}
+	aristocrats = {
+		culture = berber
+		religion = placeholder
+		size = 12
+	}
+	clergymen = {
+		culture = greco_roman
+		religion = placeholder
+		size = 25
+	}
+	clergymen = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 67
+	}
+	clergymen = {
+		culture = berber
+		religion = placeholder
+		size = 7
+	}
+	artisans = {
+		culture = greco_roman
+		religion = placeholder
+		size = 195
+	}
+	artisans = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 678
+	}
+	artisans = {
+		culture = berber
+		religion = placeholder
+		size = 56
+	}
+	soldiers = {
+		culture = greco_roman
+		religion = placeholder
+		size = 47
+	}
+	soldiers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 124
+	}
+	soldiers = {
+		culture = berber
+		religion = placeholder
+		size = 13
+	}
+	farmers = {
+		culture = greco_roman
+		religion = placeholder
+		size = 2782
+	}
+	farmers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 9697
+	}
+	farmers = {
+		culture = berber
+		religion = placeholder
+		size = 813
+	}
+}
+1737 = {
+	aristocrats = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 235
+	}
+	aristocrats = {
+		culture = greco_roman
+		religion = placeholder
+		size = 60
+	}
+	clergymen = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 189
+	}
+	artisans = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 1547
+	}
+	artisans = {
+		culture = greco_roman
+		religion = placeholder
+		size = 407
+	}
+	soldiers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 1173
+	}
+	farmers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 20425
+	}
+	farmers = {
+		culture = greco_roman
+		religion = placeholder
+		size = 5380
 	}
 }
 1738 = {
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 40
+		size = 46
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 82
+		size = 94
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 398
+		size = 458
 	}
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 104
+		size = 120
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 255
+		size = 293
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 4358
+		size = 5012
 	}
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 1148
+		size = 1320
 	}
 }
 1739 = {

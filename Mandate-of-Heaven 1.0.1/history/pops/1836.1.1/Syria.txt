@@ -2,364 +2,198 @@
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 1121
+		size = 1289
 	}
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 246
+		size = 283
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 462
+		size = 531
 	}
 	bureaucrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 101
+		size = 116
 	}
 	officers = {
 		culture = persian
 		religion = placeholder
-		size = 501
+		size = 576
 	}
 	officers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 109
+		size = 125
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 1009
+		size = 1160
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 221
+		size = 254
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 13698
+		size = 15753
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 3007
+		size = 3458
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 2088
+		size = 2401
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 457
+		size = 526
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 58135
+		size = 66855
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 12760
+		size = 14674
 	}
 }
 901 = {
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 974
+		size = 1120
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 986
+		size = 1134
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 7631
+		size = 8776
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 2657
+		size = 3056
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 85213
+		size = 97995
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 588
+		size = 676
 	}
 }
 902 = {
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1059
+		size = 1218
 	}
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 232
+		size = 267
 	}
 	bureaucrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1618
+		size = 1861
 	}
 	bureaucrats = {
 		culture = persian
 		religion = placeholder
-		size = 355
+		size = 408
 	}
 	officers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 264
+		size = 304
 	}
 	officers = {
 		culture = persian
 		religion = placeholder
-		size = 57
+		size = 66
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 976
+		size = 1122
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 214
+		size = 246
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 22659
+		size = 26058
 	}
 	artisans = {
 		culture = persian
 		religion = placeholder
-		size = 4974
+		size = 5720
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 3970
+		size = 4566
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 212
+		size = 244
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 44991
+		size = 51740
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 9875
+		size = 11356
 	}
 }
 903 = {
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 292
+		size = 336
 	}
 	aristocrats = {
 		culture = persian
 		religion = placeholder
-		size = 64
+		size = 74
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 288
+		size = 331
 	}
 	clergymen = {
 		culture = persian
 		religion = placeholder
-		size = 63
-	}
-	artisans = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 1903
-	}
-	artisans = {
-		culture = persian
-		religion = placeholder
-		size = 417
-	}
-	soldiers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 971
-	}
-	soldiers = {
-		culture = persian
-		religion = placeholder
-		size = 213
-	}
-	farmers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 20886
-	}
-	farmers = {
-		culture = persian
-		religion = placeholder
-		size = 4585
-	}
-}
-904 = {
-	aristocrats = {
-		culture = persian
-		religion = placeholder
-		size = 351
-	}
-	aristocrats = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 77
-	}
-	clergymen = {
-		culture = persian
-		religion = placeholder
-		size = 288
-	}
-	clergymen = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 63
-	}
-	artisans = {
-		culture = persian
-		religion = placeholder
-		size = 2556
-	}
-	artisans = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 561
-	}
-	soldiers = {
-		culture = persian
-		religion = placeholder
-		size = 878
-	}
-	soldiers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 191
-	}
-	farmers = {
-		culture = persian
-		religion = placeholder
-		size = 28080
-	}
-	farmers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 6163
-	}
-	bureaucrats = {
-		culture = persian
-		religion = placeholder
-		size = 194
-	}
-	bureaucrats = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 43
-	}
-}
-905 = {
-	aristocrats = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 351
-	}
-	aristocrats = {
-		culture = persian
-		religion = placeholder
-		size = 77
-	}
-	clergymen = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 319
-	}
-	clergymen = {
-		culture = persian
-		religion = placeholder
-		size = 70
-	}
-	artisans = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 2789
-	}
-	artisans = {
-		culture = persian
-		religion = placeholder
-		size = 612
-	}
-	soldiers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 1577
-	}
-	soldiers = {
-		culture = persian
-		religion = placeholder
-		size = 83
-	}
-	farmers = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 29315
-	}
-	farmers = {
-		culture = persian
-		religion = placeholder
-		size = 6434
-	}
-}
-906 = {
-	aristocrats = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 264
-	}
-	aristocrats = {
-		culture = persian
-		religion = placeholder
-		size = 57
-	}
-	clergymen = {
-		culture = eastern_roman
-		religion = placeholder
-		size = 290
-	}
-	clergymen = {
-		culture = persian
-		religion = placeholder
-		size = 63
+		size = 72
 	}
 	artisans = {
 		culture = eastern_roman
@@ -374,53 +208,219 @@
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1113
+		size = 1117
 	}
 	soldiers = {
 		culture = persian
 		religion = placeholder
-		size = 244
+		size = 245
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 24050
+		size = 24019
 	}
 	farmers = {
 		culture = persian
 		religion = placeholder
-		size = 5279
+		size = 5273
+	}
+}
+904 = {
+	aristocrats = {
+		culture = persian
+		religion = placeholder
+		size = 404
+	}
+	aristocrats = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 89
+	}
+	clergymen = {
+		culture = persian
+		religion = placeholder
+		size = 331
+	}
+	clergymen = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 72
+	}
+	artisans = {
+		culture = persian
+		religion = placeholder
+		size = 2939
+	}
+	artisans = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 645
+	}
+	soldiers = {
+		culture = persian
+		religion = placeholder
+		size = 1010
+	}
+	soldiers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 220
+	}
+	farmers = {
+		culture = persian
+		religion = placeholder
+		size = 32292
+	}
+	farmers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 7087
+	}
+	bureaucrats = {
+		culture = persian
+		religion = placeholder
+		size = 223
+	}
+	bureaucrats = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 49
+	}
+}
+905 = {
+	aristocrats = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 404
+	}
+	aristocrats = {
+		culture = persian
+		religion = placeholder
+		size = 89
+	}
+	clergymen = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 367
+	}
+	clergymen = {
+		culture = persian
+		religion = placeholder
+		size = 80
+	}
+	artisans = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 3207
+	}
+	artisans = {
+		culture = persian
+		religion = placeholder
+		size = 704
+	}
+	soldiers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 1814
+	}
+	soldiers = {
+		culture = persian
+		religion = placeholder
+		size = 95
+	}
+	farmers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 33712
+	}
+	farmers = {
+		culture = persian
+		religion = placeholder
+		size = 7399
+	}
+}
+906 = {
+	aristocrats = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 304
+	}
+	aristocrats = {
+		culture = persian
+		religion = placeholder
+		size = 66
+	}
+	clergymen = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 334
+	}
+	clergymen = {
+		culture = persian
+		religion = placeholder
+		size = 72
+	}
+	artisans = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 2516
+	}
+	artisans = {
+		culture = persian
+		religion = placeholder
+		size = 552
+	}
+	soldiers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 1280
+	}
+	soldiers = {
+		culture = persian
+		religion = placeholder
+		size = 281
+	}
+	farmers = {
+		culture = eastern_roman
+		religion = placeholder
+		size = 27657
+	}
+	farmers = {
+		culture = persian
+		religion = placeholder
+		size = 6071
 	}
 }
 907 = {
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 167
+		size = 192
 	}
 	bureaucrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 94
+		size = 108
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 171
+		size = 197
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1089
+		size = 1252
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 425
+		size = 489
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 13744
+		size = 15806
 	}
 }

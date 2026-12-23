@@ -346,27 +346,27 @@
 	aristocrats = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 456
+		size = 524
 	}
 	clergymen = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 456
+		size = 524
 	}
 	artisans = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 2229
+		size = 2563
 	}
 	soldiers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 1134
+		size = 1304
 	}
 	farmers = {
 		culture = eastern_roman
 		religion = placeholder
-		size = 24157
+		size = 27781
 	}
 }
 1835 = {

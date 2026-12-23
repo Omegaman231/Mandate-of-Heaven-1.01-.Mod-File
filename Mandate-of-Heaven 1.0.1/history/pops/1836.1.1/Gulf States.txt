@@ -2,164 +2,164 @@
 	aristocrats = {
 		culture = arab
 		religion = placeholder
-		size = 50
+		size = 57
 	}
 	clergymen = {
 		culture = arab
 		religion = placeholder
-		size = 50
+		size = 57
 	}
 	artisans = {
 		culture = arab
 		religion = placeholder
-		size = 242
+		size = 278
 	}
 	soldiers = {
 		culture = arab
 		religion = placeholder
-		size = 83
+		size = 95
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 2288
+		size = 2631
 	}
 	craftsmen = {
 		culture = arab
 		religion = placeholder
-		size = 327
+		size = 376
 	}
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 18
+		size = 21
 	}
 }
 1162 = {
 	aristocrats = {
 		culture = arab
 		religion = placeholder
-		size = 37
+		size = 43
 	}
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 47
+		size = 54
 	}
 	clergymen = {
 		culture = arab
 		religion = placeholder
-		size = 150
+		size = 172
 	}
 	artisans = {
 		culture = arab
 		religion = placeholder
-		size = 608
+		size = 699
 	}
 	soldiers = {
 		culture = arab
 		religion = placeholder
-		size = 210
+		size = 241
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 6717
+		size = 7725
 	}
 }
 1165 = {
 	aristocrats = {
 		culture = arab
 		religion = placeholder
-		size = 37
+		size = 43
 	}
 	clergymen = {
 		culture = arab
 		religion = placeholder
-		size = 37
+		size = 43
 	}
 	artisans = {
 		culture = arab
 		religion = placeholder
-		size = 241
+		size = 277
 	}
 	soldiers = {
 		culture = arab
 		religion = placeholder
-		size = 82
+		size = 94
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 2628
+		size = 3022
 	}
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 18
+		size = 21
 	}
 }
 1167 = {
 	aristocrats = {
 		culture = arab
 		religion = placeholder
-		size = 37
+		size = 43
 	}
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 44
+		size = 51
 	}
 	clergymen = {
 		culture = arab
 		religion = placeholder
-		size = 75
+		size = 86
 	}
 	artisans = {
 		culture = arab
 		religion = placeholder
-		size = 593
+		size = 682
 	}
 	soldiers = {
 		culture = arab
 		religion = placeholder
-		size = 508
+		size = 584
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 6007
+		size = 6908
 	}
 }
 1168 = {
 	aristocrats = {
 		culture = arab
 		religion = placeholder
-		size = 150
+		size = 172
 	}
 	clergymen = {
 		culture = arab
 		religion = placeholder
-		size = 224
+		size = 258
 	}
 	artisans = {
 		culture = arab
 		religion = placeholder
-		size = 857
+		size = 986
 	}
 	soldiers = {
 		culture = arab
 		religion = placeholder
-		size = 368
+		size = 423
 	}
 	farmers = {
 		culture = arab
 		religion = placeholder
-		size = 11886
+		size = 13669
 	}
 	bureaucrats = {
 		culture = arab
 		religion = placeholder
-		size = 81
+		size = 93
 	}
 }
