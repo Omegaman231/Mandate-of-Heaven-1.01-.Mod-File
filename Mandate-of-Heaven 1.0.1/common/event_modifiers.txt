@@ -1346,28 +1346,8 @@ felicior_augusto_melior_traiano = {
 }
 
 ### MOH RGO size boosts ###
-moh_rgo_boost_30 = {
-	farm_rgo_size = 0.3
-	mine_rgo_size = 0.3
-	icon = 19
-}
-moh_rgo_boost_34 = {
-	farm_rgo_size = 0.34
-	mine_rgo_size = 0.34
-	icon = 19
-}
-moh_rgo_boost_50 = {
-	farm_rgo_size = 0.5
-	mine_rgo_size = 0.5
-	icon = 19
-}
-moh_rgo_boost_100 = {
-	farm_rgo_size = 1
-	mine_rgo_size = 1
-	icon = 19
-}
-moh_rgo_boost_900 = {
-	farm_rgo_size = 9
-	mine_rgo_size = 9
+moh_rgo_boost_2500 = {
+	farm_rgo_size = 25
+	mine_rgo_size = 25
 	icon = 19
 }

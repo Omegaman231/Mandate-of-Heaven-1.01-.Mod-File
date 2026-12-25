@@ -204,6 +204,11 @@ army = {
 		type = artillery
 		home = 1702
 	}
+	regiment = {
+		name = "81. Roman Regiment"
+		type = infantry
+		home = 729
+	}
 }
 army = {
 	name = "Roman Army 4"
@@ -419,6 +424,11 @@ army = {
 		name = "70. Roman Regiment"
 		type = artillery
 		home = 764
+	}
+	regiment = {
+		name = "82. Roman Regiment"
+		type = hussar
+		home = 730
 	}
 }
 army = {

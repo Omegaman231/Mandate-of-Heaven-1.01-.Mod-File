@@ -1337,13 +1337,8 @@ moh_bureaucrat_warning_desc;Bureaucrat percentages are low across our lands, and
 moh_bureaucrat_warning_opt;Understood;;;;;;;;;;;;;x
 rome_crisis_fix_title;1860 crisis fix;;;;;;;;;;;;;x
 rome_crisis_fix_desc;Starts the crisis events if they did not fire in 1860.;;;;;;;;;;;;;x
-moh_rgo_boost_30;Expanded Resources;;;;;;;;;;;;;x
-moh_rgo_boost_30_desc;This land has more room for its resource workers.;;;;;;;;;;;;;x
-moh_rgo_boost_34;Expanded Resources;;;;;;;;;;;;;x
-moh_rgo_boost_34_desc;This land has more room for its resource workers.;;;;;;;;;;;;;x
-moh_rgo_boost_50;Expanded Resources;;;;;;;;;;;;;x
-moh_rgo_boost_50_desc;This land has more room for its resource workers.;;;;;;;;;;;;;x
-moh_rgo_boost_100;Expanded Resources;;;;;;;;;;;;;x
-moh_rgo_boost_100_desc;This land has more room for its resource workers.;;;;;;;;;;;;;x
-moh_rgo_boost_900;Expanded Resources;;;;;;;;;;;;;x
-moh_rgo_boost_900_desc;This land has more room for its resource workers.;;;;;;;;;;;;;x
+moh_rgo_boost_2500;Expanded Resources;;;;;;;;;;;;;x
+moh_rgo_boost_2500_desc;This land has more room for its resource workers.;;;;;;;;;;;;;x
+moh_palmyra_rgo_title;The Oasis Revived;;;;;;;;;;;;;x
+moh_palmyra_rgo_desc;With its people home again, the fields and wells around $PROVINCENAME$ are worked as they were of old.;;;;;;;;;;;;;x
+moh_palmyra_rgo_opt;Good;;;;;;;;;;;;;x

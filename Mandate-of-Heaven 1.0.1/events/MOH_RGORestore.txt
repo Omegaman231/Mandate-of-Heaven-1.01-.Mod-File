@@ -1,0 +1,20 @@
+# Palmyra resettled: once the Palmyrenes return home, the oasis gets a large RGO size boost.
+# Fires again if the modifier is lost (it is removed when the province changes hands).
+province_event = {
+	id = 950601
+	title = "moh_palmyra_rgo_title"
+	desc = "moh_palmyra_rgo_desc"
+
+	trigger = {
+		province_id = 907
+		has_global_flag = palmyra_returned_home
+		NOT = { has_province_modifier = moh_rgo_boost_2500 }
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = "moh_palmyra_rgo_opt"
+		add_province_modifier = { name = moh_rgo_boost_2500 duration = -1 }
+	}
+}
