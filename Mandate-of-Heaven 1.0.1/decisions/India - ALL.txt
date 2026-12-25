@@ -54,10 +54,14 @@ political_decisions = {
 	integrate_bengal = {
 		potential = {
 			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
-			NOT = { exists = BEN }
+			OR = {
+				NOT = { exists = BEN }
+				tag = TAM
+			}
 			NOT = { has_country_flag = integrate_bengal }
 		}
 		allow = {
+			year = 1845
 			BEN = {
 				all_core = {
 					OR = {
@@ -76,10 +80,14 @@ political_decisions = {
 	integrate_punjab = {
 		potential = {
 			OR = { tag = DEL tag = HIN tag = KAR tag = DEC tag = TAM tag = BHA }
-			NOT = { exists = PEN }
+			OR = {
+				NOT = { exists = PEN }
+				tag = TAM
+			}
 			NOT = { has_country_flag = integrate_punjab }
 		}
 		allow = {
+			year = 1845
 			PEN = {
 				all_core = {
 					OR = {

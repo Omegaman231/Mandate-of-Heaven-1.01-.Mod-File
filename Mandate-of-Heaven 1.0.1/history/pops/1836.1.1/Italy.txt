@@ -615,7 +615,7 @@
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 42202
+		size = 33762
 	}
 	craftsmen = {
 		culture = romano_celtic
@@ -625,7 +625,7 @@
 	artisans = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 9263
+		size = 7410
 	}
 	officers = {
 		culture = greco_roman
@@ -660,12 +660,12 @@
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 41280
+		size = 49720
 	}
 	farmers = {
 		culture = romano_celtic
 		religion = placeholder
-		size = 9061
+		size = 10914
 	}
 }
 730 = {
@@ -1835,7 +1835,7 @@
 	artisans = {
 		culture = greco_roman
 		religion = placeholder
-		size = 145217
+		size = 116174
 	}
 	soldiers = {
 		culture = greco_roman
@@ -1845,7 +1845,7 @@
 	farmers = {
 		culture = greco_roman
 		religion = placeholder
-		size = 112248
+		size = 141291
 	}
 }
 755 = {
