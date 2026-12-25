@@ -114,7 +114,7 @@ political_decisions = {
 			CHI_1086 = { add_core = THIS }
 			HAW_658 = { add_core = THIS }
 			JAP_1678 = { add_core = THIS }
-			CHI_1566 = { add_core = THIS }
+			1566 = { add_core = THIS } # Qingdao
 			3253 = { add_core = THIS }
 		}
 		ai_will_do = { factor = 1 }

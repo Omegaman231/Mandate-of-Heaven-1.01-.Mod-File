@@ -198,8 +198,10 @@ SWE_313;Sør-Norge;;;;;;;;;;;;;x;;
 #State Localisations - China;;;;;;;;;;;;;;x
 #############################################;;;;;;;;;;;;;;x
 CHI_1481;Liaoning;;;;;;;;;;;;;x;;
-CHI_1569;Weihaiwei;;;;;;;;;;;;;x;;
-CHI_1566;Qingdao;;;;;;;;;;;;;x;;
+CHI_1569;West Shandong;;;;;;;;;;;;;x;;
+CHI_1566;East Shandong;;;;;;;;;;;;;x;;
+CHI_1563;Central Shandong;;;;;;;;;;;;;x;;
+CHI_1614;Southern Zhili;;;;;;;;;;;;;x;;
 CHI_1538;Shanghai;;;;;;;;;;;;;x;;
 CHI_1606;Jiaxing;;;;;;;;;;;;;x;;
 CHI_1608;Ningbo;;;;;;;;;;;;;x;;
