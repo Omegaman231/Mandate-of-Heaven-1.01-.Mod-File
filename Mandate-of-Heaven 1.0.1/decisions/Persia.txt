@@ -21,6 +21,7 @@ political_decisions = {
 			TUR_863 = { add_core = THIS }
 			TUR_876 = { add_core = THIS }
 			GRE_837 = { add_core = THIS }
+			TUR_855 = { add_core = THIS } # Cyprus
 			TUR_805 = { add_core = THIS }
 			TUR_860 = { add_core = THIS }
 			EGY_1745 = { add_core = THIS } # Lower Egypt

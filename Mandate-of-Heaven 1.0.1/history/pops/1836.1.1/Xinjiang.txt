@@ -2,72 +2,144 @@
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 1746
+		size = 1152
 	}
 	aristocrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 383
+		size = 253
 	}
 	bureaucrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 328
+		size = 216
 	}
 	bureaucrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 72
+		size = 48
 	}
 	officers = {
 		culture = sogdian
 		religion = placeholder
-		size = 427
+		size = 282
 	}
 	officers = {
 		culture = tibetan
 		religion = placeholder
-		size = 93
+		size = 61
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 951
+		size = 628
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 208
+		size = 137
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 7569
+		size = 4996
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 1661
+		size = 1097
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 1352
+		size = 893
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 296
+		size = 196
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 35651
+		size = 23530
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 7825
+		size = 5165
+	}
+}
+3354 = {
+	aristocrats = {
+		culture = sogdian
+		religion = placeholder
+		size = 943
+	}
+	aristocrats = {
+		culture = tibetan
+		religion = placeholder
+		size = 206
+	}
+	bureaucrats = {
+		culture = sogdian
+		religion = placeholder
+		size = 178
+	}
+	bureaucrats = {
+		culture = tibetan
+		religion = placeholder
+		size = 38
+	}
+	officers = {
+		culture = sogdian
+		religion = placeholder
+		size = 230
+	}
+	officers = {
+		culture = tibetan
+		religion = placeholder
+		size = 50
+	}
+	clergymen = {
+		culture = sogdian
+		religion = placeholder
+		size = 514
+	}
+	clergymen = {
+		culture = tibetan
+		religion = placeholder
+		size = 113
+	}
+	artisans = {
+		culture = sogdian
+		religion = placeholder
+		size = 4087
+	}
+	artisans = {
+		culture = tibetan
+		religion = placeholder
+		size = 896
+	}
+	soldiers = {
+		culture = sogdian
+		religion = placeholder
+		size = 730
+	}
+	soldiers = {
+		culture = tibetan
+		religion = placeholder
+		size = 160
+	}
+	farmers = {
+		culture = sogdian
+		religion = placeholder
+		size = 19252
+	}
+	farmers = {
+		culture = tibetan
+		religion = placeholder
+		size = 4225
 	}
 }
 1595 = {
@@ -153,104 +225,104 @@
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 1252
+		size = 1502
 	}
 	aristocrats = {
 		culture = mongolic
 		religion = placeholder
-		size = 275
+		size = 330
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 658
+		size = 790
 	}
 	clergymen = {
 		culture = mongolic
 		religion = placeholder
-		size = 144
+		size = 173
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 5069
+		size = 6083
 	}
 	artisans = {
 		culture = mongolic
 		religion = placeholder
-		size = 1111
+		size = 1333
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 756
+		size = 907
 	}
 	soldiers = {
 		culture = mongolic
 		religion = placeholder
-		size = 166
+		size = 199
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 55678
+		size = 66814
 	}
 	farmers = {
 		culture = mongolic
 		religion = placeholder
-		size = 12222
+		size = 14666
 	}
 }
 1598 = {
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 559
+		size = 671
 	}
 	aristocrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 122
+		size = 146
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 296
+		size = 355
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 64
+		size = 77
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 2320
+		size = 2784
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 509
+		size = 611
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 260
+		size = 312
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 57
+		size = 68
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 25545
+		size = 30654
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 5607
+		size = 6728
 	}
 }
 1599 = {
@@ -366,51 +438,51 @@
 	aristocrats = {
 		culture = sogdian
 		religion = placeholder
-		size = 408
+		size = 490
 	}
 	aristocrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 88
+		size = 106
 	}
 	clergymen = {
 		culture = sogdian
 		religion = placeholder
-		size = 408
+		size = 490
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 88
+		size = 106
 	}
 	artisans = {
 		culture = sogdian
 		religion = placeholder
-		size = 2122
+		size = 2546
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 466
+		size = 559
 	}
 	soldiers = {
 		culture = sogdian
 		religion = placeholder
-		size = 888
+		size = 1066
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 192
+		size = 230
 	}
 	farmers = {
 		culture = sogdian
 		religion = placeholder
-		size = 23175
+		size = 27810
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 5087
+		size = 6104
 	}
 }

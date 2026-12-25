@@ -65066,19 +65066,19 @@
     }
 
     text_position = {
-        x = 4011.000000
-        y = 1396.000000
+        x = 4000.000000
+        y = 1420.000000
     }
 
-    text_scale = 4.099998
+    text_scale = 3.000000
     building_construction = {
         x = 4009.000000
         y = 1420.000000
     }
 
     military_construction = {
-        x = 4011.000000
-        y = 1391.000000
+        x = 3996.000000
+        y = 1426.000000
     }
 
     factory = {
@@ -65088,8 +65088,8 @@
 
     building_position = {
         fort = {
-            x = 3985.000000
-            y = 1401.000000
+            x = 3988.000000
+            y = 1422.000000
         }
 
     }
@@ -120876,6 +120876,42 @@
 
     building_rotation = {
         naval_base = 3.981814
+    }
+
+}
+3354 = {
+    unit = {
+        x = 4015.000000
+        y = 1379.000000
+    }
+
+    text_position = {
+        x = 4015.000000
+        y = 1372.000000
+    }
+
+    text_scale = 3.000000
+    building_construction = {
+        x = 4008.000000
+        y = 1384.000000
+    }
+
+    military_construction = {
+        x = 4022.000000
+        y = 1384.000000
+    }
+
+    factory = {
+        x = 4021.000000
+        y = 1372.000000
+    }
+
+    building_position = {
+        fort = {
+            x = 4009.000000
+            y = 1374.000000
+        }
+
     }
 
 }

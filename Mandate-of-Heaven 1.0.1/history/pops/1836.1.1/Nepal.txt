@@ -2,123 +2,123 @@
 	aristocrats = {
 		culture = hindustani
 		religion = placeholder
-		size = 1560
+		size = 1872
 	}
 	aristocrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 1040
+		size = 1248
 	}
 	bureaucrats = {
 		culture = hindustani
 		religion = placeholder
-		size = 104
+		size = 125
 	}
 	bureaucrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 70
+		size = 84
 	}
 	officers = {
 		culture = hindustani
 		religion = placeholder
-		size = 134
+		size = 161
 	}
 	officers = {
 		culture = tibetan
 		religion = placeholder
-		size = 90
+		size = 108
 	}
 	clergymen = {
 		culture = hindustani
 		religion = placeholder
-		size = 854
+		size = 1025
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 570
+		size = 684
 	}
 	artisans = {
 		culture = hindustani
 		religion = placeholder
-		size = 5771
+		size = 6925
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 3847
+		size = 4616
 	}
 	soldiers = {
 		culture = hindustani
 		religion = placeholder
-		size = 4380
+		size = 5256
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 2920
+		size = 3504
 	}
 	farmers = {
 		culture = hindustani
 		religion = placeholder
-		size = 68074
+		size = 81689
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 45382
+		size = 54458
 	}
 }
 1327 = {
 	aristocrats = {
 		culture = hindustani
 		religion = placeholder
-		size = 1170
+		size = 1404
 	}
 	aristocrats = {
 		culture = tibetan
 		religion = placeholder
-		size = 780
+		size = 936
 	}
 	clergymen = {
 		culture = hindustani
 		religion = placeholder
-		size = 614
+		size = 737
 	}
 	clergymen = {
 		culture = tibetan
 		religion = placeholder
-		size = 410
+		size = 492
 	}
 	artisans = {
 		culture = hindustani
 		religion = placeholder
-		size = 5058
+		size = 6070
 	}
 	artisans = {
 		culture = tibetan
 		religion = placeholder
-		size = 3372
+		size = 4046
 	}
 	soldiers = {
 		culture = hindustani
 		religion = placeholder
-		size = 990
+		size = 1188
 	}
 	soldiers = {
 		culture = tibetan
 		religion = placeholder
-		size = 660
+		size = 792
 	}
 	farmers = {
 		culture = hindustani
 		religion = placeholder
-		size = 58766
+		size = 70519
 	}
 	farmers = {
 		culture = tibetan
 		religion = placeholder
-		size = 39178
+		size = 47014
 	}
 }

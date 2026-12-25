@@ -147,13 +147,11 @@
 3349;1590;impassable;0;0;Lijiang-Lhodrak
 
 #Pamirs (based stuff icen/munch added)
-1226;1594;impassable;0;0;Leh-Kashgar
-1210;1594;impassable;0;0;Faizabad-Kashgar
-1208;1594;impassable;0;0;Khorug-Kashgar
-1210;1208;impassable;0;0;Faizabad-Khorug
+1226;3354;impassable;0;0;Leh-Yarkand
+1210;3354;impassable;0;0;Faizabad-Yarkand
+1208;3354;impassable;0;0;Khorug-Yarkand
 1210;1225;impassable;0;0;Faizabad-Gilgit
 1210;1223;impassable;0;0;Faizabad-Chitral
-1216;1223;impassable;0;0;Jalalabad-Chitral
 
 #Afghanistan-Pakistan (retarded shit icen/munch added)
 #1219;1217;impassable;0;0;Quetta-Ghazni
